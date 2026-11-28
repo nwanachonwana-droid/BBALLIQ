@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- SITE BUILD v46 -- bump this and the install.sh site check together -->
+<!-- SITE BUILD v47 -- bump this and the install.sh site check together -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharpz Basketball — performance</title>
@@ -382,8 +382,13 @@ const SPLIT_TABS = [
   { key: 'confidence', label: 'CONFIDENCE' },
   { key: 'week',       label: 'BY WEEK' },
   { key: 'venue',      label: 'VENUE' },
+  { key: 'tier',       label: 'CONF TIER' },
   { key: 'league',     label: 'CONFERENCE' },
 ];
+// Below this a league is one line in a summary rather than a row of
+// its own. Thirty-three rows where every floor is unreachable is not
+// a table, it is a list of sample sizes.
+const TINY_N = 10;
 const CUT_NOTE = {
   margin: 'The number we published, home floor included.',
   effmargin: 'The same cut with the home floor removed, so a home 7 '
@@ -397,7 +402,11 @@ const CUT_NOTE = {
     + 'in conference play.',
   league: 'Almost nothing here clears its own floor. A twenty-game '
     + 'conference needs a 26 point gap before it can be told apart '
-    + 'from its claim.',
+    + 'from its claim, and the smallest need more than the 100 a gap '
+    + 'can even reach. Use CONF TIER instead.',
+  tier: 'The same leagues in three groups of roughly two hundred '
+    + 'picks, cut on league rating -- never on results. Individually '
+    + 'no conference can be called; pooled this way they can.',
 };
 let SPLITS = null, SPLIT = 'margin', METRIC = 'won';
 
@@ -418,7 +427,9 @@ function renderSplits() {
   if (METRIC === 'margin' && !marginOK) METRIC = 'won';
   const all = (SPLITS[SPLIT] || []).slice();
   const big = all.filter(callable);
-  const small = all.filter(r => !callable(r));
+  const rest = all.filter(r => !callable(r));
+  const tiny = rest.filter(r => r.n < TINY_N);
+  const small = rest.filter(r => r.n >= TINY_N);
   if (METRIC === 'margin') {
     big.sort((a, b) => (b.bias === null || b.bias === undefined ? -1e9
       : b.bias) - (a.bias === null || a.bias === undefined ? -1e9
@@ -480,12 +491,17 @@ function renderSplits() {
       <div class="catc mono" style="color: var(--dim)">${pc(r.claimed)}</div>
       <div class="catc mono" style="color: ${col}">${sgn(r.gap)}</div></div>`;
   };
+  // The gap keeps its colour here, muted, because the question
+  // "which way is this leaning" is worth answering even where the
+  // answer cannot be called. Full strength is reserved for the rows
+  // that cleared their floor, so the two tables cannot be confused.
   const thin = r => `<div class="catrow">
       <div class="catname" style="font-weight: 500; color: var(--mid)">${
         esc(r.key === '?' ? 'unrated' : r.key)}</div>
       <div class="catn mono" style="color: var(--dim)">${r.n}</div>
       <div class="catc mono" style="color: var(--dim)">${pc(r.rate)}</div>
-      <div class="catc mono" style="color: var(--dim)">${sgn(r.gap)}</div>
+      <div class="catc mono" style="opacity: .55; color: ${
+        r.gap > 0 ? 'var(--win)' : 'var(--loss)'}">${sgn(r.gap)}</div>
       <div class="catc mono" style="color: var(--dim)">${
         r.mde === null || r.mde === undefined ? '--'
           : r.mde.toFixed(1)}</div></div>`;
@@ -530,6 +546,15 @@ function renderSplits() {
       <div class="catc mono">GAP</div>
       <div class="catc mono">NEEDED</div>
     </div>${small.map(thin).join('')}
+    ${!tiny.length ? '' : `<div class="mono" style="font-size: 11px;
+      color: var(--dim); margin-top: 12px; line-height: 1.7;
+      max-width: 62ch">${tiny.length} not listed, with fewer than
+      ${TINY_N} picks each: ${tiny.slice().sort((a, b) => b.n - a.n)
+        .map(r => esc(r.key === '?' ? 'unrated' : r.key) + ' ' + r.n)
+        .join(', ')}. At those sizes the gap needed runs from
+      ${Math.round(Math.min(...tiny.map(r => r.mde)))} points to over
+      100 -- and a gap cannot exceed 100 -- so no performance at all
+      could separate them from their claim.</div>`}
     <div class="mono" style="font-size: 11px; color: var(--dim);
       margin-top: 8px; line-height: 1.7; max-width: 62ch">NEEDED is the
       gap that group would have to show before it could be told apart
