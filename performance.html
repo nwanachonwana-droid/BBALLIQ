@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- SITE BUILD v44 -- bump this and the install.sh site check together -->
+<!-- SITE BUILD v45 -- bump this and the install.sh site check together -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharpz Basketball — performance</title>
@@ -369,16 +369,44 @@ const SPLIT_TABS = [
   { key: 'venue',  label: 'HOME / ROAD' },
   { key: 'margin', label: 'FAVOURITE SIZE' },
 ];
-let SPLITS = null, SPLIT = 'league';
+// TWO METRICS OVER THE SAME THREE CUTS.
+//
+// WON is the moneyline: did the team we picked win, against what we
+// claimed. MARGIN is the second record, and it does NOT rank on
+// "made the margin" -- that number sits on 50% by construction,
+// because half the time a team beats our own published number and
+// half the time it does not. 50% there is the NULL, not a result.
+//
+// The column that carries information is BIAS: the mean signed miss
+// in points. MAE tells you how noisy a group is, which is risk a
+// book prices in too. A non-zero BIAS says the model systematically
+// under- or over-calls that group, and that is the only thing in
+// this table a spread could be wrong about in a direction worth
+// taking. So MARGIN ranks on BIAS.
+let SPLITS = null, SPLIT = 'league', METRIC = 'won';
+
+function hasMargin() {
+  return SPLIT_TABS.some(t => (SPLITS[t.key] || [])
+    .some(r => r.bias !== null && r.bias !== undefined));
+}
 
 function renderSplits() {
   const el = document.getElementById('collegeSplits');
   if (!el || !SPLITS) return;
+  const marginOK = hasMargin();
+  if (METRIC === 'margin' && !marginOK) METRIC = 'won';
   const all = SPLITS[SPLIT] || [];
   const big = all.filter(r => r.n >= SPLIT_MIN_N);
   const small = all.filter(r => r.n < SPLIT_MIN_N);
+  if (METRIC === 'margin') {
+    big.sort((a, b) => (b.bias === null || b.bias === undefined ? -1e9
+      : b.bias) - (a.bias === null || a.bias === undefined ? -1e9
+      : a.bias));
+  }
   const pc = v => (v * 100).toFixed(1) + '%';
   const sgn = v => (v > 0 ? '+' : '') + (v * 100).toFixed(1);
+  const pts = v => (v === null || v === undefined) ? '--'
+    : (v > 0 ? '+' : '') + v.toFixed(1);
   const tabs = SPLIT_TABS.map(t => {
     const on = t.key === SPLIT;
     const n = (SPLITS[t.key] || []).filter(r => r.n >= SPLIT_MIN_N).length;
@@ -391,11 +419,40 @@ function renderSplits() {
       color: ${on ? '#0A0D12' : (n ? 'var(--mid)' : 'var(--dim)')};
       opacity: ${n ? 1 : .45}">${t.label}</button>`;
   }).join('');
+  const metricTabs = [
+    { key: 'won', label: 'WON', on: true },
+    { key: 'margin', label: 'MARGIN', on: marginOK },
+  ].map(m => `<button data-metric="${m.key}" ${m.on ? '' : 'disabled'}
+      style="font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+      letter-spacing: 1.2px; padding: 7px 11px; border-radius: 999px;
+      cursor: ${m.on ? 'pointer' : 'default'};
+      border: 1px solid ${m.key === METRIC ? 'var(--ink)' : 'var(--line)'};
+      background: ${m.key === METRIC ? 'var(--ink)' : 'transparent'};
+      color: ${m.key === METRIC ? '#0A0D12'
+        : (m.on ? 'var(--mid)' : 'var(--dim)')};
+      opacity: ${m.on ? 1 : .45}">${m.label}</button>`).join('');
   const line = r => {
+    const nm = `<div class="catname">${esc(
+      r.key === '?' ? 'unrated' : r.key)}</div>`;
+    if (METRIC === 'margin') {
+      const z = r.bias_z, flag = z !== null && z !== undefined
+        && Math.abs(z) > 2;
+      const col = (r.bias === null || r.bias === undefined) ? 'var(--dim)'
+        : (r.bias > 0 ? 'var(--win)' : 'var(--loss)');
+      return `<div class="catrow">${nm}
+        <div class="catn mono">${r.e_n || 0}</div>
+        <div class="catc mono" style="color: var(--dim)">${
+          (r.m_rate === null || r.m_rate === undefined)
+            ? '--' : pc(r.m_rate)}</div>
+        <div class="catc mono">${
+          (r.mae === null || r.mae === undefined)
+            ? '--' : r.mae.toFixed(1)}</div>
+        <div class="catc mono" style="color: ${col}">${pts(r.bias)}${
+          flag ? ' !' : ''}</div></div>`;
+    }
     const flag = r.z !== null && r.z !== undefined && Math.abs(r.z) > 2;
     const col = r.gap > 0 ? 'var(--win)' : 'var(--loss)';
-    return `<div class="catrow">
-      <div class="catname">${esc(r.key === '?' ? 'unrated' : r.key)}</div>
+    return `<div class="catrow">${nm}
       <div class="catn mono">${r.n}</div>
       <div class="catc mono">${pc(r.rate)}</div>
       <div class="catc mono" style="color: var(--dim)">${pc(r.claimed)}</div>
@@ -405,14 +462,22 @@ function renderSplits() {
   el.innerHTML = `
     <h3 class="arch" style="font-weight: 800; font-size: 20px;
         letter-spacing: -0.5px; margin: 30px 0 10px">Where it is sharpest</h3>
-    <div style="display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px">
+    <div style="display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 8px">
       ${tabs}</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px">
+      ${metricTabs}</div>
     <div class="mono" style="font-size: 11px; color: var(--dim);
-         margin-bottom: 8px; line-height: 1.7; max-width: 62ch">
-      Ranked on GAP -- won minus claimed. Not on win rate: a group full
-      of lopsided games wins often and proves nothing, so the only
+         margin-bottom: 8px; line-height: 1.7; max-width: 62ch">${
+      METRIC === 'margin' ? `Ranked on BIAS -- the mean signed miss in
+      points, where + means the pick beat our published number by more
+      than we said. MADE sits near 50% everywhere by construction, so
+      it is the null, not a result. OFF BY is noise, which a book
+      prices in too. BIAS is the only column here that points at a
+      spread being wrong in a direction worth taking.`
+      : `Ranked on GAP -- won minus claimed. Not on win rate: a group
+      full of lopsided games wins often and proves nothing, so the only
       honest comparison is against what the model said about those
-      same games.</div>
+      same games.`}</div>
     ${!big.length ? `<div class="mono" style="font-size: 12px;
         color: var(--dim)">Nothing with ${SPLIT_MIN_N} or more graded
         games yet.</div>` : `
@@ -420,9 +485,10 @@ function renderSplits() {
       <div class="catname mono">${esc(
         (SPLIT_TABS.find(t => t.key === SPLIT) || {}).label || '')}</div>
       <div class="catn mono">N</div>
-      <div class="catc mono">WON</div>
-      <div class="catc mono">CLAIMED</div>
-      <div class="catc mono">GAP</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'MADE' : 'WON'}</div>
+      <div class="catc mono">${
+        METRIC === 'margin' ? 'OFF BY' : 'CLAIMED'}</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'BIAS' : 'GAP'}</div>
     </div>${big.map(line).join('')}`}
     ${!small.length ? '' : `<div class="mono" style="font-size: 11px;
       color: var(--dim); margin-top: 10px; line-height: 1.7;
@@ -430,10 +496,17 @@ function renderSplits() {
       the gap is noise at that size: ${small.map(r =>
         esc(r.key === '?' ? 'unrated' : r.key) + ' ' + r.n).join(', ')}.</div>`}
     <div class="mono" style="font-size: 11px; color: var(--dim);
-      margin-top: 8px; line-height: 1.7; max-width: 62ch">A group marked
-      ! is more than 2 SD from what it claimed.</div>`;
+      margin-top: 8px; line-height: 1.7; max-width: 62ch">${
+      METRIC === 'margin' ? `A group marked ! has a bias more than 2 SD
+      from zero. Everything else is a group whose misses cancel out,
+      which is what an unbiased margin looks like.`
+      : 'A group marked ! is more than 2 SD from what it claimed.'}</div>`;
   el.querySelectorAll('button[data-split]').forEach(b => {
     b.onclick = () => { if (!b.disabled) { SPLIT = b.dataset.split;
+      renderSplits(); } };
+  });
+  el.querySelectorAll('button[data-metric]').forEach(b => {
+    b.onclick = () => { if (!b.disabled) { METRIC = b.dataset.metric;
       renderSplits(); } };
   });
 }
