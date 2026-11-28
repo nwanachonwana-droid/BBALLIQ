@@ -1,7 +1,7 @@
 {
  "day": "20261128",
- "build": "2026-11-28b",
- "generated": "2026-11-28T11:27:43-05:00",
+ "build": "2026-11-28c",
+ "generated": "2026-11-28T14:34:03-05:00",
  "reliability": {
   "misses": 0.461,
   "share": 0.418,
@@ -45,7 +45,7 @@
     "opp": "CHI",
     "base": 12.7,
     "mins": 20.2,
-    "zs": 2.812,
+    "zs": 2.995,
     "lift": null,
     "why": "soft from rim; CHI drtg +3.4 vs last season",
     "parts": {
@@ -58,30 +58,12 @@
     }
    },
    {
-    "player": "quenton jackson",
-    "team": "IND",
-    "opp": "CHI",
-    "base": 10.1,
-    "mins": 21.4,
-    "zs": 1.925,
-    "lift": null,
-    "why": "soft from rim; CHI drtg +3.4 vs last season",
-    "parts": {
-     "drift": 3.430000000000007,
-     "w_now": 0.2,
-     "via_w": 0.526,
-     "via_share": 0.329,
-     "three_att": null,
-     "thin_zone": false
-    }
-   },
-   {
     "player": "wendell carter jr",
     "team": "ORL",
     "opp": "WSH",
     "base": 13.0,
     "mins": 31.5,
-    "zs": 1.46,
+    "zs": 1.584,
     "lift": null,
     "why": "soft from rim; WSH drtg -6.8 vs last season",
     "parts": {
@@ -99,7 +81,7 @@
     "opp": "MIL",
     "base": 13.3,
     "mins": 27.0,
-    "zs": 1.376,
+    "zs": 1.495,
     "lift": null,
     "why": "soft from three; MIL drtg +0.8 vs last season",
     "parts": {
@@ -117,7 +99,7 @@
     "opp": "OKC",
     "base": 9.2,
     "mins": 25.8,
-    "zs": 1.291,
+    "zs": 1.407,
     "lift": null,
     "why": "soft from three; OKC drtg -1.8 vs last season",
     "parts": {
@@ -128,164 +110,23 @@
      "three_att": 4.5,
      "thin_zone": false
     }
-   }
-  ],
-  "threes": [
-   {
-    "player": "shai gilgeousalexander",
-    "team": "OKC",
-    "opp": "MIL",
-    "base": 2.4,
-    "mins": 32.3,
-    "zs": 1.551,
-    "lift": 0.22,
-    "why": "MIL is +1.38 from three; he takes 6.6 a game at 36%; MIL drtg +0.8 vs last season",
-    "parts": {
-     "att": 6.6,
-     "pct": 0.361,
-     "att_seen": 119.0,
-     "drift": 0.7599999999999909,
-     "w_now": 0.2
-    }
    },
    {
-    "player": "jared mccain",
-    "team": "OKC",
-    "opp": "MIL",
-    "base": 2.3,
-    "mins": 27.0,
-    "zs": 1.551,
-    "lift": 0.21,
-    "why": "MIL is +1.38 from three; he takes 6.9 a game at 33%; MIL drtg +0.8 vs last season",
-    "parts": {
-     "att": 6.9,
-     "pct": 0.335,
-     "att_seen": 131.0,
-     "drift": 0.7599999999999909,
-     "w_now": 0.2
-    }
-   },
-   {
-    "player": "andrew nembhard",
+    "player": "aaron nesmith",
     "team": "IND",
     "opp": "CHI",
-    "base": 2.1,
-    "mins": 31.7,
-    "zs": 0.943,
-    "lift": 0.12,
-    "why": "CHI is +0.83 from three; he takes 5.5 a game at 39%; CHI drtg +3.4 vs last season",
+    "base": 11.7,
+    "mins": 26.7,
+    "zs": 1.319,
+    "lift": null,
+    "why": "soft from rim; CHI drtg +3.4 vs last season; that zone is 34% of his fit",
     "parts": {
-     "att": 5.5,
-     "pct": 0.386,
-     "att_seen": 83.0,
      "drift": 3.430000000000007,
-     "w_now": 0.2
-    }
-   },
-   {
-    "player": "pascal siakam",
-    "team": "IND",
-    "opp": "CHI",
-    "base": 1.7,
-    "mins": 31.2,
-    "zs": 0.943,
-    "lift": 0.1,
-    "why": "CHI is +0.83 from three; he takes 4.7 a game at 36%; CHI drtg +3.4 vs last season",
-    "parts": {
-     "att": 4.7,
-     "pct": 0.356,
-     "att_seen": 85.0,
-     "drift": 3.430000000000007,
-     "w_now": 0.2
-    }
-   },
-   {
-    "player": "desmond bane",
-    "team": "ORL",
-    "opp": "WSH",
-    "base": 4.0,
-    "mins": 33.9,
-    "zs": 0.346,
-    "lift": 0.08,
-    "why": "WSH is +0.29 from three; he takes 9.7 a game at 41%; WSH drtg -6.8 vs last season",
-    "parts": {
-     "att": 9.7,
-     "pct": 0.409,
-     "att_seen": 155.0,
-     "drift": -6.810000000000002,
-     "w_now": 0.2
-    }
-   }
-  ],
-  "reb": [
-   {
-    "player": "ivica zubac",
-    "team": "IND",
-    "opp": "CHI",
-    "base": 10.3,
-    "mins": 25.6,
-    "zs": 0.379,
-    "lift": 0.23,
-    "why": "97 misses in CHI games (+0.88); CHI leaves 1.19 more on the floor than average",
-    "parts": {
-     "vol": 0.88,
-     "shr": 1.19
-    }
-   },
-   {
-    "player": "kelel ware",
-    "team": "MIL",
-    "opp": "OKC",
-    "base": 7.1,
-    "mins": 19.0,
-    "zs": 0.527,
-    "lift": 0.22,
-    "why": "100 misses in OKC games (+1.96); OKC leaves 0.64 more on the floor than average",
-    "parts": {
-     "vol": 1.96,
-     "shr": 0.64
-    }
-   },
-   {
-    "player": "isaiah hartenstein",
-    "team": "OKC",
-    "opp": "MIL",
-    "base": 10.7,
-    "mins": 25.4,
-    "zs": 0.327,
-    "lift": 0.21,
-    "why": "99 misses in MIL games (+1.45); MIL leaves 0.43 more on the floor than average",
-    "parts": {
-     "vol": 1.45,
-     "shr": 0.43
-    }
-   },
-   {
-    "player": "wendell carter jr",
-    "team": "ORL",
-    "opp": "WSH",
-    "base": 8.2,
-    "mins": 31.5,
-    "zs": 0.412,
-    "lift": 0.2,
-    "why": "98 misses in WSH games (+0.91); WSH leaves 1.27 more on the floor than average",
-    "parts": {
-     "vol": 0.91,
-     "shr": 1.27
-    }
-   },
-   {
-    "player": "franz wagner",
-    "team": "ORL",
-    "opp": "WSH",
-    "base": 6.5,
-    "mins": 35.6,
-    "zs": 0.412,
-    "lift": 0.16,
-    "why": "98 misses in WSH games (+0.91); WSH leaves 1.27 more on the floor than average",
-    "parts": {
-     "vol": 0.91,
-     "shr": 1.27
+     "w_now": 0.2,
+     "via_w": 0.335,
+     "via_share": 0.152,
+     "three_att": null,
+     "thin_zone": false
     }
    }
   ],
@@ -296,7 +137,7 @@
     "opp": "ORL",
     "base": 9.1,
     "mins": 33.8,
-    "zs": 0.751,
+    "zs": 0.745,
     "lift": 0.41,
     "why": "ORL allows 29.3 ast/100 (+1.17 after shrinking to 48% reliability)",
     "parts": {}
@@ -307,7 +148,7 @@
     "opp": "BKN",
     "base": 4.1,
     "mins": 21.3,
-    "zs": 0.853,
+    "zs": 0.846,
     "lift": 0.21,
     "why": "BKN allows 29.5 ast/100 (+1.31 after shrinking to 48% reliability)",
     "parts": {}
@@ -318,7 +159,7 @@
     "opp": "ORL",
     "base": 4.4,
     "mins": 33.2,
-    "zs": 0.751,
+    "zs": 0.745,
     "lift": 0.2,
     "why": "ORL allows 29.3 ast/100 (+1.17 after shrinking to 48% reliability)",
     "parts": {}
@@ -329,7 +170,7 @@
     "opp": "BKN",
     "base": 3.1,
     "mins": 30.6,
-    "zs": 0.853,
+    "zs": 0.846,
     "lift": 0.16,
     "why": "BKN allows 29.5 ast/100 (+1.31 after shrinking to 48% reliability)",
     "parts": {}
@@ -348,201 +189,8 @@
   ]
  },
  "pra": [],
- "points_threes": [
-  {
-   "player": "jared mccain",
-   "team": "OKC",
-   "opp": "MIL",
-   "pts_z": 1.376,
-   "thr_z": 1.551,
-   "pts_why": "soft from three; MIL drtg +0.8 vs last season",
-   "thr_why": "MIL is +1.38 from three; he takes 6.9 a game at 33%; MIL drtg +0.8 vs last season",
-   "via": "three",
-   "same_claim": true
-  }
- ],
- "picks": [
-  {
-   "player": "shai gilgeousalexander",
-   "team": "OKC",
-   "opp": "MIL",
-   "market": "threes",
-   "side": "under",
-   "zs": 1.551,
-   "base": 2.4,
-   "mins": 32.3,
-   "why": "MIL is +1.38 from three; he takes 6.6 a game at 36%; MIL drtg +0.8 vs last season",
-   "parts": {
-    "att": 6.6,
-    "pct": 0.361,
-    "att_seen": 119.0,
-    "drift": 0.7599999999999909,
-    "w_now": 0.2
-   },
-   "via": null,
-   "mpg_raw": 33.9,
-   "min_cut": 1.69,
-   "blowout_risk": 0.2643,
-   "tier": "star",
-   "sd": 1.93,
-   "sd_n": 18,
-   "g": 18,
-   "corroborated": false,
-   "line": 2.5,
-   "call": {
-    "side": "under",
-    "p": 0.5942,
-    "p_over": 0.4058,
-    "dist": "negbin",
-    "tier": "star",
-    "need": 0.526,
-    "buffer": 0.03,
-    "clears": true,
-    "margin": 0.0682
-   },
-   "p": 0.5942,
-   "edge": 0.0682,
-   "claim": [
-    "MIL",
-    "three"
-   ]
-  },
-  {
-   "player": "jabari smith jr",
-   "team": "HOU",
-   "opp": "PHI",
-   "market": "threes",
-   "side": "over",
-   "zs": 0.014,
-   "base": 2.2,
-   "mins": 31.1,
-   "why": "PHI is -0.01 from three; he takes 5.8 a game at 38%; PHI drtg -12.0 vs last season",
-   "parts": {
-    "att": 5.8,
-    "pct": 0.384,
-    "att_seen": 110.0,
-    "drift": -11.969999999999999,
-    "w_now": 0.2
-   },
-   "via": null,
-   "mpg_raw": 32.9,
-   "min_cut": 1.84,
-   "blowout_risk": 0.2882,
-   "tier": "star",
-   "sd": 1.77,
-   "sd_n": 19,
-   "g": 19,
-   "corroborated": false,
-   "line": 1.5,
-   "call": {
-    "side": "over",
-    "p": 0.5934,
-    "p_over": 0.5934,
-    "dist": "negbin",
-    "tier": "star",
-    "need": 0.526,
-    "buffer": 0.03,
-    "clears": true,
-    "margin": 0.0674
-   },
-   "p": 0.5934,
-   "edge": 0.0674,
-   "claim": [
-    "PHI",
-    "three"
-   ]
-  },
-  {
-   "player": "tristan da silva",
-   "team": "ORL",
-   "opp": "WSH",
-   "market": "threes",
-   "side": "over",
-   "zs": 0.346,
-   "base": 3.1,
-   "mins": 29.3,
-   "why": "WSH is +0.29 from three; he takes 8.1 a game at 39%; WSH drtg -6.8 vs last season",
-   "parts": {
-    "att": 8.1,
-    "pct": 0.388,
-    "att_seen": 121.0,
-    "drift": -6.810000000000002,
-    "w_now": 0.2
-   },
-   "via": null,
-   "mpg_raw": 29.8,
-   "min_cut": 0.48,
-   "blowout_risk": 0.1375,
-   "tier": "main",
-   "sd": 1.86,
-   "sd_n": 15,
-   "g": 15,
-   "corroborated": false,
-   "line": 2.5,
-   "call": {
-    "side": "over",
-    "p": 0.5858,
-    "p_over": 0.5858,
-    "dist": "negbin",
-    "tier": "main",
-    "need": 0.5275,
-    "buffer": 0.03,
-    "clears": true,
-    "margin": 0.0583
-   },
-   "p": 0.5858,
-   "edge": 0.0583,
-   "claim": [
-    "WSH",
-    "three"
-   ]
-  },
-  {
-   "player": "kevin durant",
-   "team": "HOU",
-   "opp": "PHI",
-   "market": "threes",
-   "side": "under",
-   "zs": 0.014,
-   "base": 1.6,
-   "mins": 31.7,
-   "why": "PHI is -0.01 from three; he takes 4.1 a game at 38%; PHI drtg -12.0 vs last season",
-   "parts": {
-    "att": 4.1,
-    "pct": 0.379,
-    "att_seen": 78.0,
-    "drift": -11.969999999999999,
-    "w_now": 0.2
-   },
-   "via": null,
-   "mpg_raw": 33.5,
-   "min_cut": 1.84,
-   "blowout_risk": 0.2882,
-   "tier": "star",
-   "sd": 1.57,
-   "sd_n": 19,
-   "g": 19,
-   "corroborated": false,
-   "line": 1.5,
-   "call": {
-    "side": "under",
-    "p": 0.5673,
-    "p_over": 0.4327,
-    "dist": "negbin",
-    "tier": "star",
-    "need": 0.526,
-    "buffer": 0.03,
-    "clears": true,
-    "margin": 0.0413
-   },
-   "p": 0.5673,
-   "edge": 0.0413,
-   "claim": [
-    "PHI",
-    "three"
-   ]
-  }
- ],
+ "points_threes": [],
+ "picks": [],
  "goto": [
   {
    "player": "wendell carter jr",
@@ -583,8 +231,8 @@
    "z": 0.39,
    "lift": null,
    "why": "soft from rim; WSH drtg -6.8 vs last season",
-   "zs_raw": 1.46,
-   "zs": 1.46,
+   "zs_raw": 1.584,
+   "zs": 1.584,
    "goto": 0.979,
    "goto_why": "14% blowout risk, 0.9m already off the minutes"
   },
@@ -620,53 +268,10 @@
    "z": 1.305,
    "lift": 0.16,
    "why": "BKN allows 29.5 ast/100 (+1.31 after shrinking to 48% reliability)",
-   "zs_raw": 1.763,
-   "zs": 0.853,
+   "zs_raw": 1.748,
+   "zs": 0.846,
    "goto": 0.975,
    "goto_why": "16% blowout risk, 0.6m already off the minutes"
-  },
-  {
-   "player": "shai gilgeousalexander",
-   "team": "OKC",
-   "opp": "MIL",
-   "market": "threes",
-   "base": 2.4,
-   "mins": 32.3,
-   "g": 18,
-   "min_src": "log",
-   "parts": {
-    "att": 6.6,
-    "pct": 0.361,
-    "att_seen": 119.0,
-    "drift": 0.7599999999999909,
-    "w_now": 0.2
-   },
-   "rfac": 1.0,
-   "rest": "3d off",
-   "opp_rest": "B2B",
-   "market_on": true,
-   "minutes_on": true,
-   "mpg_raw": 33.9,
-   "tier": "star",
-   "blowout_risk": 0.2643,
-   "min_cut": 1.69,
-   "sd": 1.93,
-   "sd_w": 0.643,
-   "sd_n": 18,
-   "mkt": 1.074,
-   "status": null,
-   "doubt": false,
-   "implied": 120.0,
-   "gtotal": 228.5,
-   "spread": -11.5,
-   "via": null,
-   "z": 1.38,
-   "lift": 0.22,
-   "why": "MIL is +1.38 from three; he takes 6.6 a game at 36%; MIL drtg +0.8 vs last season",
-   "zs_raw": 1.551,
-   "zs": 1.551,
-   "goto": 0.96,
-   "goto_why": "26% blowout risk, 1.7m already off the minutes"
   },
   {
    "player": "trae young",
@@ -700,50 +305,54 @@
    "z": 1.166,
    "lift": 0.41,
    "why": "ORL allows 29.3 ast/100 (+1.17 after shrinking to 48% reliability)",
-   "zs_raw": 1.551,
-   "zs": 0.751,
+   "zs_raw": 1.539,
+   "zs": 0.745,
    "goto": 0.86,
    "goto_why": "14% blowout risk, 0.9m already off the minutes"
   },
   {
-   "player": "pascal siakam",
-   "team": "IND",
-   "opp": "CHI",
-   "market": "reb",
-   "base": 6.2,
-   "mins": 31.2,
+   "player": "amen thompson",
+   "team": "HOU",
+   "opp": "PHI",
+   "market": "pts",
+   "base": 15.3,
+   "mins": 30.8,
    "g": 18,
    "min_src": "log",
    "parts": {
-    "vol": 0.88,
-    "shr": 1.19
+    "drift": -11.969999999999999,
+    "w_now": 0.2,
+    "via_w": 0.536,
+    "via_share": 0.383,
+    "three_att": null,
+    "thin_zone": false
    },
-   "rfac": 0.484,
-   "rest": "B2B",
-   "opp_rest": "3d off",
+   "rfac": 1.0,
+   "rest": "3d off",
+   "opp_rest": "B2B",
    "market_on": true,
    "minutes_on": true,
-   "mpg_raw": 32.1,
+   "mpg_raw": 32.6,
    "tier": "star",
-   "blowout_risk": 0.1339,
-   "min_cut": 0.86,
-   "sd": 3.14,
+   "blowout_risk": 0.2882,
+   "min_cut": 1.84,
+   "sd": 6.69,
    "sd_w": 0.643,
    "sd_n": 18,
-   "mkt": 1.051,
+   "mkt": 0.997,
    "status": null,
    "doubt": false,
-   "implied": 115.8,
-   "gtotal": 234.5,
-   "spread": 3.0,
-   "via": null,
-   "z": 2.067,
-   "lift": 0.14,
-   "why": "97 misses in CHI games (+0.88); CHI leaves 1.19 more on the floor than average",
-   "zs_raw": 0.784,
-   "zs": 0.379,
-   "goto": 0.8,
-   "goto_why": "13% blowout risk, 0.9m already off the minutes; share-led, not volume"
+   "implied": 116.2,
+   "gtotal": 220.0,
+   "spread": -12.5,
+   "via": "rim",
+   "z": 0.06,
+   "lift": null,
+   "why": "soft from rim; PHI drtg -12.0 vs last season",
+   "zs_raw": 0.128,
+   "zs": 0.128,
+   "goto": 0.038,
+   "goto_why": "29% blowout risk, 1.8m already off the minutes"
   }
  ],
  "note": "No price was consulted. These are matchup rankings -- which spots on tonight's slate the model likes, before the market gets a vote. Whether any of them is worth backing is a separate question that needs a line."

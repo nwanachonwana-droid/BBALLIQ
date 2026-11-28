@@ -1,6 +1,6 @@
 {
- "build": "2026-11-28b",
- "generated": "2026-11-28T11:27:43-05:00",
+ "build": "2026-11-28c",
+ "generated": "2026-11-28T14:34:03-05:00",
  "beat": 59,
  "graded": 107,
  "mean_z": -0.03,
@@ -55,6 +55,23 @@
    "beat": null,
    "zact": null,
    "p": 0.6233
+  },
+  {
+   "day": "20261128",
+   "rank": 4,
+   "player": "amen thompson",
+   "team": "HOU",
+   "opp": "PHI",
+   "market": "pts",
+   "base": 15.3,
+   "mins": 30.8,
+   "zs": 0.066,
+   "actual": null,
+   "min": null,
+   "target": 15,
+   "beat": null,
+   "zact": null,
+   "p": 0.5476
   },
   {
    "day": "20261128",
