@@ -1,5 +1,5 @@
 {
- "build": "2026-11-28o",
+ "build": "2026-11-28r",
  "day": "20261128",
  "gate": 0.6,
  "picks": [
@@ -23,7 +23,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -45,7 +45,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -67,7 +67,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -89,7 +89,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 6g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -111,7 +111,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -133,7 +133,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (40% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -155,7 +155,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -177,7 +177,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -199,7 +199,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -221,7 +221,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -243,7 +243,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -265,7 +265,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -287,7 +287,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -309,7 +309,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -331,7 +331,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -353,7 +353,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -375,7 +375,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -397,7 +397,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -419,7 +419,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (29% away, 7g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -441,7 +441,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -463,7 +463,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -485,7 +485,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -507,7 +507,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -529,7 +529,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (40% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -551,7 +551,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -573,7 +573,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -595,7 +595,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -617,7 +617,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -639,7 +639,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (40% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -661,7 +661,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -683,7 +683,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -705,7 +705,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -727,7 +727,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -749,7 +749,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -771,7 +771,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -793,7 +793,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -815,7 +815,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -837,7 +837,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -859,7 +859,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -881,7 +881,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -903,7 +903,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -925,7 +925,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -947,7 +947,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -969,7 +969,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -991,7 +991,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1013,7 +1013,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1035,7 +1035,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1057,7 +1057,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1079,7 +1079,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1101,7 +1101,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1123,7 +1123,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1145,7 +1145,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1167,7 +1167,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1189,7 +1189,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1211,7 +1211,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1233,7 +1233,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1255,7 +1255,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1277,7 +1277,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1299,7 +1299,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1321,7 +1321,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (40% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1343,7 +1343,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   },
   {
    "day": "20261128",
@@ -1365,20 +1365,20 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28o"
+   "build": "2026-11-28r"
   }
  ],
  "picks_all": 62,
  "max_conf": 1.01,
- "wins": 482,
- "graded": 645,
- "brier": 0.1593,
+ "wins": 486,
+ "graded": 649,
+ "brier": 0.1589,
  "bins": [
   {
    "bin": "60%-70%",
-   "n": 144,
-   "predicted": 0.6517,
-   "actual": 0.6042
+   "n": 146,
+   "predicted": 0.6519,
+   "actual": 0.6096
   },
   {
    "bin": "70%-80%",
@@ -1394,23 +1394,23 @@
   },
   {
    "bin": "90%-100%",
-   "n": 189,
+   "n": 190,
    "predicted": 0.9657,
-   "actual": 0.9894
+   "actual": 0.9895
   }
  ],
  "bands": [
   {
    "band": "50%-60%",
-   "n": 71,
-   "wins": 35,
-   "rate": 0.493
+   "n": 72,
+   "wins": 36,
+   "rate": 0.5
   },
   {
    "band": "60%-80%",
-   "n": 287,
-   "wins": 180,
-   "rate": 0.627
+   "n": 289,
+   "wins": 182,
+   "rate": 0.63
   },
   {
    "band": "80%-95%",
@@ -1420,8 +1420,8 @@
   },
   {
    "band": "95%-100%",
-   "n": 132,
-   "wins": 132,
+   "n": 133,
+   "wins": 133,
    "rate": 1.0
   }
  ],
@@ -1467,22 +1467,22 @@
    },
    {
     "key": "PL",
-    "n": 8,
-    "wins": 6,
-    "rate": 0.75,
-    "claimed": 0.6418,
-    "gap": 0.1082,
-    "z": 0.65,
-    "mde": 47.5,
+    "n": 9,
+    "wins": 7,
+    "rate": 0.7778,
+    "claimed": 0.6368,
+    "gap": 0.141,
+    "z": 0.89,
+    "mde": 44.9,
     "unreachable": false,
-    "m_n": 8,
-    "m_made": 5,
-    "m_rate": 0.625,
-    "e_n": 8,
-    "mae": 10.8,
-    "bias": 6.0,
-    "bias_sd": 12.2,
-    "bias_z": 1.39
+    "m_n": 9,
+    "m_made": 6,
+    "m_rate": 0.6667,
+    "e_n": 9,
+    "mae": 9.9,
+    "bias": 5.6,
+    "bias_sd": 11.5,
+    "bias_z": 1.46
    },
    {
     "key": "SC",
@@ -1638,22 +1638,41 @@
    },
    {
     "key": "ACC",
-    "n": 58,
-    "wins": 49,
-    "rate": 0.8448,
-    "claimed": 0.8474,
-    "gap": -0.0026,
-    "z": -0.06,
-    "mde": 13.2,
+    "n": 59,
+    "wins": 50,
+    "rate": 0.8475,
+    "claimed": 0.8494,
+    "gap": -0.0019,
+    "z": -0.05,
+    "mde": 13.0,
     "unreachable": false,
-    "m_n": 58,
-    "m_made": 30,
-    "m_rate": 0.5172,
-    "e_n": 58,
-    "mae": 11.5,
-    "bias": 1.6,
-    "bias_sd": 14.1,
+    "m_n": 59,
+    "m_made": 31,
+    "m_rate": 0.5254,
+    "e_n": 59,
+    "mae": 11.3,
+    "bias": 1.5,
+    "bias_sd": 14.0,
     "bias_z": 0.84
+   },
+   {
+    "key": "BSth",
+    "n": 8,
+    "wins": 6,
+    "rate": 0.75,
+    "claimed": 0.7555,
+    "gap": -0.0055,
+    "z": -0.04,
+    "mde": 42.5,
+    "unreachable": false,
+    "m_n": 8,
+    "m_made": 4,
+    "m_rate": 0.5,
+    "e_n": 8,
+    "mae": 10.0,
+    "bias": 4.9,
+    "bias_sd": 11.5,
+    "bias_z": 1.2
    },
    {
     "key": "?",
@@ -1789,25 +1808,6 @@
     "bias_z": 0.21
    },
    {
-    "key": "BSth",
-    "n": 7,
-    "wins": 5,
-    "rate": 0.7143,
-    "claimed": 0.7733,
-    "gap": -0.059,
-    "z": -0.38,
-    "mde": 44.3,
-    "unreachable": false,
-    "m_n": 7,
-    "m_made": 3,
-    "m_rate": 0.4286,
-    "e_n": 7,
-    "mae": 9.1,
-    "bias": 3.3,
-    "bias_sd": 11.4,
-    "bias_z": 0.76
-   },
-   {
     "key": "B10",
     "n": 61,
     "wins": 50,
@@ -1865,6 +1865,25 @@
     "bias_z": -0.32
    },
    {
+    "key": "MVC",
+    "n": 16,
+    "wins": 10,
+    "rate": 0.625,
+    "claimed": 0.7538,
+    "gap": -0.1288,
+    "z": -1.24,
+    "mde": 30.2,
+    "unreachable": false,
+    "m_n": 16,
+    "m_made": 5,
+    "m_rate": 0.3125,
+    "e_n": 16,
+    "mae": 7.9,
+    "bias": -2.3,
+    "bias_sd": 9.1,
+    "bias_z": -1.0
+   },
+   {
     "key": "MEAC",
     "n": 2,
     "wins": 1,
@@ -1901,25 +1920,6 @@
     "bias": -5.8,
     "bias_sd": 5.4,
     "bias_z": -3.2
-   },
-   {
-    "key": "MVC",
-    "n": 15,
-    "wins": 9,
-    "rate": 0.6,
-    "claimed": 0.7576,
-    "gap": -0.1576,
-    "z": -1.48,
-    "mde": 31.0,
-    "unreachable": false,
-    "m_n": 15,
-    "m_made": 4,
-    "m_rate": 0.2667,
-    "e_n": 15,
-    "mae": 8.1,
-    "bias": -2.8,
-    "bias_sd": 9.2,
-    "bias_z": -1.17
    },
    {
     "key": "Slnd",
@@ -2077,41 +2077,41 @@
    },
    {
     "key": "home",
-    "n": 406,
-    "wins": 331,
-    "rate": 0.8153,
-    "claimed": 0.8499,
-    "gap": -0.0346,
-    "z": -2.09,
+    "n": 408,
+    "wins": 333,
+    "rate": 0.8162,
+    "claimed": 0.8498,
+    "gap": -0.0336,
+    "z": -2.04,
     "mde": 5.0,
     "unreachable": false,
-    "m_n": 406,
-    "m_made": 207,
-    "m_rate": 0.5099,
-    "e_n": 406,
+    "m_n": 408,
+    "m_made": 209,
+    "m_rate": 0.5123,
+    "e_n": 408,
     "mae": 10.7,
     "bias": 0.7,
     "bias_sd": 13.3,
-    "bias_z": 1.03
+    "bias_z": 1.05
    },
    {
     "key": "neutral",
-    "n": 188,
-    "wins": 117,
-    "rate": 0.6223,
-    "claimed": 0.6637,
-    "gap": -0.0414,
-    "z": -1.23,
+    "n": 190,
+    "wins": 119,
+    "rate": 0.6263,
+    "claimed": 0.6632,
+    "gap": -0.0369,
+    "z": -1.11,
     "mde": 9.6,
     "unreachable": false,
-    "m_n": 188,
-    "m_made": 85,
-    "m_rate": 0.4521,
-    "e_n": 188,
+    "m_n": 190,
+    "m_made": 87,
+    "m_rate": 0.4579,
+    "e_n": 190,
     "mae": 9.2,
-    "bias": -0.3,
+    "bias": -0.2,
     "bias_sd": 11.6,
-    "bias_z": -0.32
+    "bias_z": -0.2
    }
   ],
   "margin": [
@@ -2136,77 +2136,77 @@
    },
    {
     "key": "10-20",
-    "n": 161,
-    "wins": 144,
-    "rate": 0.8944,
-    "claimed": 0.8976,
-    "gap": -0.0032,
-    "z": -0.13,
+    "n": 162,
+    "wins": 145,
+    "rate": 0.8951,
+    "claimed": 0.898,
+    "gap": -0.0029,
+    "z": -0.12,
     "mde": 6.7,
     "unreachable": false,
-    "m_n": 161,
-    "m_made": 84,
-    "m_rate": 0.5217,
-    "e_n": 161,
-    "mae": 10.3,
+    "m_n": 162,
+    "m_made": 85,
+    "m_rate": 0.5247,
+    "e_n": 162,
+    "mae": 10.2,
     "bias": 1.3,
-    "bias_sd": 13.0,
+    "bias_sd": 12.9,
     "bias_z": 1.27
    },
    {
     "key": "0-5",
-    "n": 178,
-    "wins": 101,
-    "rate": 0.5674,
-    "claimed": 0.6024,
-    "gap": -0.035,
-    "z": -0.96,
-    "mde": 10.3,
+    "n": 180,
+    "wins": 103,
+    "rate": 0.5722,
+    "claimed": 0.6026,
+    "gap": -0.0303,
+    "z": -0.84,
+    "mde": 10.2,
     "unreachable": false,
-    "m_n": 178,
-    "m_made": 92,
-    "m_rate": 0.5169,
-    "e_n": 178,
+    "m_n": 180,
+    "m_made": 94,
+    "m_rate": 0.5222,
+    "e_n": 180,
     "mae": 9.2,
-    "bias": -0.7,
+    "bias": -0.6,
     "bias_sd": 11.5,
-    "bias_z": -0.81
+    "bias_z": -0.69
    },
    {
     "key": "5-10",
-    "n": 198,
-    "wins": 129,
-    "rate": 0.6515,
-    "claimed": 0.7406,
-    "gap": -0.089,
-    "z": -2.87,
+    "n": 199,
+    "wins": 130,
+    "rate": 0.6533,
+    "claimed": 0.7403,
+    "gap": -0.0871,
+    "z": -2.81,
     "mde": 8.7,
     "unreachable": false,
-    "m_n": 198,
-    "m_made": 83,
-    "m_rate": 0.4192,
-    "e_n": 198,
-    "mae": 10.2,
+    "m_n": 199,
+    "m_made": 84,
+    "m_rate": 0.4221,
+    "e_n": 199,
+    "mae": 10.1,
     "bias": -1.0,
-    "bias_sd": 12.7,
-    "bias_z": -1.16
+    "bias_sd": 12.6,
+    "bias_z": -1.13
    }
   ],
   "effmargin": [
    {
     "key": "10-20",
-    "n": 137,
-    "wins": 131,
-    "rate": 0.9562,
-    "claimed": 0.9249,
-    "gap": 0.0313,
-    "z": 1.42,
+    "n": 138,
+    "wins": 132,
+    "rate": 0.9565,
+    "claimed": 0.9251,
+    "gap": 0.0314,
+    "z": 1.43,
     "mde": 6.3,
     "unreachable": false,
-    "m_n": 137,
-    "m_made": 76,
-    "m_rate": 0.5547,
-    "e_n": 137,
+    "m_n": 138,
+    "m_made": 77,
+    "m_rate": 0.558,
+    "e_n": 138,
     "mae": 9.9,
     "bias": 2.8,
     "bias_sd": 12.4,
@@ -2252,43 +2252,43 @@
    },
    {
     "key": "0-5",
-    "n": 243,
-    "wins": 136,
-    "rate": 0.5597,
-    "claimed": 0.6431,
-    "gap": -0.0834,
-    "z": -2.75,
+    "n": 246,
+    "wins": 139,
+    "rate": 0.565,
+    "claimed": 0.643,
+    "gap": -0.078,
+    "z": -2.59,
     "mde": 8.6,
     "unreachable": false,
-    "m_n": 243,
-    "m_made": 109,
-    "m_rate": 0.4486,
-    "e_n": 243,
+    "m_n": 246,
+    "m_made": 112,
+    "m_rate": 0.4553,
+    "e_n": 246,
     "mae": 9.7,
-    "bias": -1.8,
+    "bias": -1.7,
     "bias_sd": 12.1,
-    "bias_z": -2.34
+    "bias_z": -2.2
    }
   ],
   "confidence": [
    {
     "key": "90+",
-    "n": 189,
-    "wins": 187,
-    "rate": 0.9894,
+    "n": 190,
+    "wins": 188,
+    "rate": 0.9895,
     "claimed": 0.9657,
-    "gap": 0.0237,
-    "z": 1.82,
+    "gap": 0.0238,
+    "z": 1.83,
     "mde": 3.7,
     "unreachable": false,
-    "m_n": 189,
-    "m_made": 109,
-    "m_rate": 0.5767,
-    "e_n": 189,
-    "mae": 10.6,
+    "m_n": 190,
+    "m_made": 110,
+    "m_rate": 0.5789,
+    "e_n": 190,
+    "mae": 10.5,
     "bias": 3.0,
-    "bias_sd": 13.0,
-    "bias_z": 3.16
+    "bias_sd": 12.9,
+    "bias_z": 3.17
    },
    {
     "key": "80-90",
@@ -2311,41 +2311,41 @@
    },
    {
     "key": "60-70",
-    "n": 144,
-    "wins": 87,
-    "rate": 0.6042,
-    "claimed": 0.6517,
-    "gap": -0.0476,
-    "z": -1.2,
-    "mde": 11.1,
+    "n": 146,
+    "wins": 89,
+    "rate": 0.6096,
+    "claimed": 0.6519,
+    "gap": -0.0423,
+    "z": -1.07,
+    "mde": 11.0,
     "unreachable": false,
-    "m_n": 144,
-    "m_made": 69,
-    "m_rate": 0.4792,
-    "e_n": 144,
+    "m_n": 146,
+    "m_made": 71,
+    "m_rate": 0.4863,
+    "e_n": 146,
     "mae": 9.9,
-    "bias": -1.4,
+    "bias": -1.2,
     "bias_sd": 12.1,
-    "bias_z": -1.38
+    "bias_z": -1.22
    },
    {
     "key": "under 60",
-    "n": 71,
-    "wins": 35,
-    "rate": 0.493,
-    "claimed": 0.5455,
-    "gap": -0.0526,
-    "z": -0.89,
-    "mde": 16.5,
+    "n": 72,
+    "wins": 36,
+    "rate": 0.5,
+    "claimed": 0.5462,
+    "gap": -0.0462,
+    "z": -0.79,
+    "mde": 16.4,
     "unreachable": false,
-    "m_n": 71,
-    "m_made": 40,
-    "m_rate": 0.5634,
-    "e_n": 71,
-    "mae": 8.4,
+    "m_n": 72,
+    "m_made": 41,
+    "m_rate": 0.5694,
+    "e_n": 72,
+    "mae": 8.3,
     "bias": 0.7,
     "bias_sd": 10.9,
-    "bias_z": 0.54
+    "bias_z": 0.57
    },
    {
     "key": "70-80",
@@ -2389,22 +2389,22 @@
    },
    {
     "key": "week 4",
-    "n": 271,
-    "wins": 184,
-    "rate": 0.679,
+    "n": 275,
+    "wins": 188,
+    "rate": 0.6836,
     "claimed": 0.7226,
-    "gap": -0.0437,
-    "z": -1.71,
+    "gap": -0.039,
+    "z": -1.54,
     "mde": 7.6,
     "unreachable": false,
-    "m_n": 271,
-    "m_made": 135,
-    "m_rate": 0.4982,
-    "e_n": 271,
-    "mae": 9.9,
-    "bias": 0.3,
-    "bias_sd": 12.5,
-    "bias_z": 0.42
+    "m_n": 275,
+    "m_made": 139,
+    "m_rate": 0.5055,
+    "e_n": 275,
+    "mae": 9.8,
+    "bias": 0.4,
+    "bias_sd": 12.4,
+    "bias_z": 0.54
    },
    {
     "key": "week 2",
@@ -2448,18 +2448,18 @@
    },
    {
     "key": "mid major",
-    "n": 251,
-    "wins": 193,
-    "rate": 0.7689,
-    "claimed": 0.786,
-    "gap": -0.0171,
-    "z": -0.7,
+    "n": 252,
+    "wins": 194,
+    "rate": 0.7698,
+    "claimed": 0.7867,
+    "gap": -0.0168,
+    "z": -0.69,
     "mde": 7.2,
     "unreachable": false,
-    "m_n": 251,
-    "m_made": 131,
-    "m_rate": 0.5219,
-    "e_n": 251,
+    "m_n": 252,
+    "m_made": 132,
+    "m_rate": 0.5238,
+    "e_n": 252,
     "mae": 10.6,
     "bias": 0.6,
     "bias_sd": 13.3,
@@ -2486,151 +2486,94 @@
    },
    {
     "key": "low major",
-    "n": 201,
-    "wins": 128,
-    "rate": 0.6368,
-    "claimed": 0.7102,
-    "gap": -0.0734,
-    "z": -2.36,
-    "mde": 9.0,
+    "n": 204,
+    "wins": 131,
+    "rate": 0.6422,
+    "claimed": 0.7092,
+    "gap": -0.067,
+    "z": -2.17,
+    "mde": 8.9,
     "unreachable": false,
-    "m_n": 201,
-    "m_made": 88,
-    "m_rate": 0.4378,
-    "e_n": 201,
+    "m_n": 204,
+    "m_made": 91,
+    "m_rate": 0.4461,
+    "e_n": 204,
     "mae": 9.3,
-    "bias": -0.7,
+    "bias": -0.6,
     "bias_sd": 11.5,
-    "bias_z": -0.88
+    "bias_z": -0.73
+   }
+  ],
+  "homeedge": [
+   {
+    "key": "home underdog",
+    "n": 71,
+    "wins": 46,
+    "rate": 0.6479,
+    "claimed": 0.66,
+    "gap": -0.0121,
+    "z": -0.22,
+    "mde": 15.7,
+    "unreachable": false,
+    "m_n": 71,
+    "m_made": 43,
+    "m_rate": 0.6056,
+    "e_n": 71,
+    "mae": 9.4,
+    "bias": 0.9,
+    "bias_sd": 11.9,
+    "bias_z": 0.61
+   },
+   {
+    "key": "home favoured",
+    "n": 388,
+    "wins": 321,
+    "rate": 0.8273,
+    "claimed": 0.8638,
+    "gap": -0.0365,
+    "z": -2.22,
+    "mde": 4.9,
+    "unreachable": false,
+    "m_n": 388,
+    "m_made": 197,
+    "m_rate": 0.5077,
+    "e_n": 388,
+    "mae": 10.8,
+    "bias": 0.6,
+    "bias_sd": 13.4,
+    "bias_z": 0.94
+   },
+   {
+    "key": "neutral site",
+    "n": 190,
+    "wins": 119,
+    "rate": 0.6263,
+    "claimed": 0.6632,
+    "gap": -0.0369,
+    "z": -1.11,
+    "mde": 9.6,
+    "unreachable": false,
+    "m_n": 190,
+    "m_made": 87,
+    "m_rate": 0.4579,
+    "e_n": 190,
+    "mae": 9.2,
+    "bias": -0.2,
+    "bias_sd": 11.6,
+    "bias_z": -0.2
    }
   ]
  },
  "margin": {
-  "n": 645,
+  "n": 649,
   "mae": 10.2,
   "bias": 0.4,
-  "within5": 0.305,
-  "within10": 0.567
+  "within5": 0.307,
+  "within10": 0.569
  },
- "margin_wins": 323,
- "margin_graded": 645,
+ "margin_wins": 327,
+ "margin_graded": 649,
  "history": [
-  {
-   "day": "20261125",
-   "game_id": "401929005",
-   "home": "62",
-   "away": "2916",
-   "home_name": "Hawai'i",
-   "away_name": "Incarnate Word",
-   "neutral": false,
-   "pick": "62",
-   "pick_name": "Hawai'i",
-   "side": "home",
-   "conf": 0.8947,
-   "below_gate": false,
-   "margin": 13.8,
-   "venue_flag": "weak_road",
-   "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
-   "venue_effect": "safer",
-   "build": "2026-11-22a",
-   "result": "win",
-   "actual": "Incarnate Word 81 @ Hawai'i 83",
-   "graded_at": "2026-11-26T09:05:11.669428-05:00",
-   "final_home": 83,
-   "final_away": 81,
-   "actual_margin": 2,
-   "margin_err": -11.8,
-   "margin_target": 14,
-   "margin_got": 2,
-   "margin_result": "loss"
-  },
-  {
-   "day": "20261125",
-   "game_id": "401929406",
-   "home": "233",
-   "away": "2029",
-   "home_name": "South Dakota",
-   "away_name": "AR-Pine Bluff",
-   "neutral": false,
-   "pick": "233",
-   "pick_name": "South Dakota",
-   "side": "home",
-   "conf": 0.8625,
-   "below_gate": false,
-   "margin": 12.0,
-   "venue_flag": "weak_road",
-   "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
-   "venue_effect": "safer",
-   "build": "2026-11-22a",
-   "result": "win",
-   "actual": "AR-Pine Bluff 50 @ South Dakota 86",
-   "graded_at": "2026-11-26T09:05:11.669440-05:00",
-   "final_home": 86,
-   "final_away": 50,
-   "actual_margin": 36,
-   "margin_err": 24.0,
-   "margin_target": 12,
-   "margin_got": 36,
-   "margin_result": "win"
-  },
-  {
-   "day": "20261125",
-   "game_id": "401920847",
-   "home": "350",
-   "away": "2900",
-   "home_name": "UNC Wilmington",
-   "away_name": "St Thomas",
-   "neutral": false,
-   "pick": "350",
-   "pick_name": "UNC Wilmington",
-   "side": "home",
-   "conf": 0.8612,
-   "below_gate": false,
-   "margin": 11.9,
-   "venue_flag": "weak_road",
-   "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
-   "venue_effect": "safer",
-   "build": "2026-11-22a",
-   "result": "win",
-   "actual": "St Thomas 77 @ UNC Wilmington 86",
-   "graded_at": "2026-11-26T09:05:11.669448-05:00",
-   "final_home": 86,
-   "final_away": 77,
-   "actual_margin": 9,
-   "margin_err": -2.9,
-   "margin_target": 12,
-   "margin_got": 9,
-   "margin_result": "loss"
-  },
-  {
-   "day": "20261125",
-   "game_id": "401920858",
-   "home": "276",
-   "away": "2504",
-   "home_name": "Marshall",
-   "away_name": "Prairie View",
-   "neutral": false,
-   "pick": "276",
-   "pick_name": "Marshall",
-   "side": "home",
-   "conf": 0.861,
-   "below_gate": false,
-   "margin": 11.9,
-   "venue_flag": "weak_road",
-   "venue_note": "weak road team (0% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
-   "venue_effect": "safer",
-   "build": "2026-11-22a",
-   "result": "win",
-   "actual": "Prairie View 58 @ Marshall 64",
-   "graded_at": "2026-11-26T09:05:11.669457-05:00",
-   "final_home": 64,
-   "final_away": 58,
-   "actual_margin": 6,
-   "margin_err": -5.9,
-   "margin_target": 12,
-   "margin_got": 6,
-   "margin_result": "loss"
-  },
   {
    "day": "20261125",
    "game_id": "401924705",
@@ -5993,6 +5936,134 @@
    "margin_err": 0.7,
    "margin_target": 0,
    "margin_got": 1,
+   "margin_result": "win"
+  },
+  {
+   "day": "20261128",
+   "game_id": "401920310",
+   "home": "59",
+   "away": "2016",
+   "home_name": "Georgia Tech",
+   "away_name": "Alcorn St",
+   "neutral": false,
+   "pick": "59",
+   "pick_name": "Georgia Tech",
+   "side": "home",
+   "conf": 0.9631,
+   "below_gate": false,
+   "margin": 19.7,
+   "exp_home": 91.71,
+   "exp_away": 72.05,
+   "proj_total": 163.76,
+   "venue_flag": "weak_road",
+   "venue_note": "weak road team (0% away, 6g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
+   "venue_effect": "safer",
+   "build": "2026-11-28o",
+   "result": "win",
+   "actual": "Alcorn St 77 @ Georgia Tech 97",
+   "graded_at": "2026-11-28T15:14:07.391456-05:00",
+   "final_home": 97,
+   "final_away": 77,
+   "actual_margin": 20,
+   "margin_err": 0.3,
+   "margin_target": 20,
+   "margin_got": 20,
+   "margin_result": "win"
+  },
+  {
+   "day": "20261128",
+   "game_id": "401927389",
+   "home": "2460",
+   "away": "2523",
+   "home_name": "Northern Iowa",
+   "away_name": "Robert Morris",
+   "neutral": false,
+   "pick": "2460",
+   "pick_name": "Northern Iowa",
+   "side": "home",
+   "conf": 0.6967,
+   "below_gate": false,
+   "margin": 5.7,
+   "exp_home": 78.7,
+   "exp_away": 73.04,
+   "proj_total": 151.74,
+   "venue_flag": "weak_road",
+   "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
+   "venue_effect": "safer",
+   "build": "2026-11-28o",
+   "result": "win",
+   "actual": "Robert Morris 60 @ Northern Iowa 71",
+   "graded_at": "2026-11-28T15:14:07.391562-05:00",
+   "final_home": 71,
+   "final_away": 60,
+   "actual_margin": 11,
+   "margin_err": 5.3,
+   "margin_target": 6,
+   "margin_got": 11,
+   "margin_result": "win"
+  },
+  {
+   "day": "20261128",
+   "game_id": "401921414",
+   "home": "2515",
+   "away": "2261",
+   "home_name": "Radford",
+   "away_name": "Hampton",
+   "neutral": true,
+   "pick": "2515",
+   "pick_name": "Radford",
+   "side": "home",
+   "conf": 0.6311,
+   "below_gate": false,
+   "margin": 3.7,
+   "exp_home": 69.27,
+   "exp_away": 65.59,
+   "proj_total": 134.86,
+   "venue_flag": "weak_road",
+   "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
+   "venue_effect": "safer",
+   "build": "2026-11-28o",
+   "result": "win",
+   "actual": "Hampton 54 @ Radford 74",
+   "graded_at": "2026-11-28T15:14:07.391582-05:00",
+   "final_home": 74,
+   "final_away": 54,
+   "actual_margin": 20,
+   "margin_err": 16.3,
+   "margin_target": 4,
+   "margin_got": 20,
+   "margin_result": "win"
+  },
+  {
+   "day": "20261128",
+   "game_id": "401920775",
+   "home": "2142",
+   "away": "261",
+   "home_name": "Colgate",
+   "away_name": "Vermont",
+   "neutral": true,
+   "pick": "2142",
+   "pick_name": "Colgate",
+   "side": "home",
+   "conf": 0.5973,
+   "below_gate": true,
+   "margin": 2.7,
+   "exp_home": 73.58,
+   "exp_away": 70.87,
+   "proj_total": 144.46,
+   "venue_flag": "weak_road",
+   "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
+   "venue_effect": "safer",
+   "build": "2026-11-28o",
+   "result": "win",
+   "actual": "Vermont 58 @ Colgate 63",
+   "graded_at": "2026-11-28T15:14:07.391600-05:00",
+   "final_home": 63,
+   "final_away": 58,
+   "actual_margin": 5,
+   "margin_err": 2.3,
+   "margin_target": 3,
+   "margin_got": 5,
    "margin_result": "win"
   }
  ]

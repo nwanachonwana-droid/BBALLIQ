@@ -1,7 +1,7 @@
 {
  "day": "20261128",
  "build": "2026-11-28c",
- "generated": "2026-11-28T14:45:28-05:00",
+ "generated": "2026-11-28T15:14:08-05:00",
  "reliability": {
   "misses": 0.461,
   "share": 0.418,
@@ -45,7 +45,7 @@
     "opp": "CHI",
     "base": 12.7,
     "mins": 20.2,
-    "zs": 2.995,
+    "zs": 2.948,
     "lift": null,
     "why": "soft from rim; CHI drtg +3.4 vs last season",
     "parts": {
@@ -63,7 +63,7 @@
     "opp": "WSH",
     "base": 13.0,
     "mins": 31.5,
-    "zs": 1.584,
+    "zs": 1.551,
     "lift": null,
     "why": "soft from rim; WSH drtg -6.8 vs last season",
     "parts": {
@@ -81,7 +81,7 @@
     "opp": "MIL",
     "base": 13.3,
     "mins": 27.0,
-    "zs": 1.495,
+    "zs": 1.463,
     "lift": null,
     "why": "soft from three; MIL drtg +0.8 vs last season",
     "parts": {
@@ -99,7 +99,7 @@
     "opp": "OKC",
     "base": 9.2,
     "mins": 25.8,
-    "zs": 1.407,
+    "zs": 1.376,
     "lift": null,
     "why": "soft from three; OKC drtg -1.8 vs last season",
     "parts": {
@@ -117,7 +117,7 @@
     "opp": "CHI",
     "base": 11.7,
     "mins": 26.7,
-    "zs": 1.319,
+    "zs": 1.289,
     "lift": null,
     "why": "soft from rim; CHI drtg +3.4 vs last season; that zone is 34% of his fit",
     "parts": {
@@ -137,8 +137,8 @@
     "opp": "ORL",
     "base": 9.1,
     "mins": 33.8,
-    "zs": 0.745,
-    "lift": 0.41,
+    "zs": 0.728,
+    "lift": 0.4,
     "why": "ORL allows 29.3 ast/100 (+1.17 after shrinking to 48% reliability)",
     "parts": {}
    },
@@ -148,7 +148,7 @@
     "opp": "BKN",
     "base": 4.1,
     "mins": 21.3,
-    "zs": 0.846,
+    "zs": 0.834,
     "lift": 0.21,
     "why": "BKN allows 29.5 ast/100 (+1.31 after shrinking to 48% reliability)",
     "parts": {}
@@ -159,8 +159,8 @@
     "opp": "ORL",
     "base": 4.4,
     "mins": 33.2,
-    "zs": 0.745,
-    "lift": 0.2,
+    "zs": 0.728,
+    "lift": 0.19,
     "why": "ORL allows 29.3 ast/100 (+1.17 after shrinking to 48% reliability)",
     "parts": {}
    },
@@ -170,7 +170,7 @@
     "opp": "BKN",
     "base": 3.1,
     "mins": 30.6,
-    "zs": 0.846,
+    "zs": 0.834,
     "lift": 0.16,
     "why": "BKN allows 29.5 ast/100 (+1.31 after shrinking to 48% reliability)",
     "parts": {}
@@ -181,8 +181,8 @@
     "opp": "CHI",
     "base": 2.1,
     "mins": 26.7,
-    "zs": -0.029,
-    "lift": -0.0,
+    "zs": -0.078,
+    "lift": -0.01,
     "why": "CHI allows 27.6 ast/100 (+0.11 after shrinking to 48% reliability)",
     "parts": {}
    }
@@ -231,8 +231,8 @@
    "z": 0.39,
    "lift": null,
    "why": "soft from rim; WSH drtg -6.8 vs last season",
-   "zs_raw": 1.584,
-   "zs": 1.584,
+   "zs_raw": 1.551,
+   "zs": 1.551,
    "goto": 0.979,
    "goto_why": "14% blowout risk, 0.9m already off the minutes"
   },
@@ -268,8 +268,8 @@
    "z": 1.305,
    "lift": 0.16,
    "why": "BKN allows 29.5 ast/100 (+1.31 after shrinking to 48% reliability)",
-   "zs_raw": 1.748,
-   "zs": 0.846,
+   "zs_raw": 1.723,
+   "zs": 0.834,
    "goto": 0.975,
    "goto_why": "16% blowout risk, 0.6m already off the minutes"
   },
@@ -303,11 +303,11 @@
    "spread": 3.5,
    "via": null,
    "z": 1.166,
-   "lift": 0.41,
+   "lift": 0.4,
    "why": "ORL allows 29.3 ast/100 (+1.17 after shrinking to 48% reliability)",
-   "zs_raw": 1.539,
-   "zs": 0.745,
-   "goto": 0.86,
+   "zs_raw": 1.504,
+   "zs": 0.728,
+   "goto": 0.852,
    "goto_why": "14% blowout risk, 0.9m already off the minutes"
   },
   {
@@ -349,9 +349,9 @@
    "z": 0.06,
    "lift": null,
    "why": "soft from rim; PHI drtg -12.0 vs last season",
-   "zs_raw": 0.128,
-   "zs": 0.128,
-   "goto": 0.038,
+   "zs_raw": 0.11,
+   "zs": 0.11,
+   "goto": 0.028,
    "goto_why": "29% blowout risk, 1.8m already off the minutes"
   }
  ],

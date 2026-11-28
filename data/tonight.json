@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:45:29.738768-05:00",
+ "generated": "2026-11-28T15:14:10.028819-05:00",
  "day": "20261128",
  "source": "Covers.com",
  "counts": {
@@ -165,13 +165,13 @@
    "minutes": "locked",
    "components": {
     "pts": {
-     "line": 32.5,
+     "line": 32.0,
      "side": "under",
      "projection": 26.81,
      "ev_pct": 21.12,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4705
+     "prob_over": 0.4764
     },
     "reb": {
      "line": 4.5,
@@ -179,8 +179,8 @@
      "projection": 3.83,
      "ev_pct": -6.14,
      "src": "books",
-     "n_books": 7,
-     "prob_over": 0.4405
+     "n_books": 8,
+     "prob_over": 0.445
     },
     "ast": {
      "line": 5.5,
@@ -188,8 +188,8 @@
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 7,
-     "prob_over": 0.4646
+     "n_books": 8,
+     "prob_over": 0.4632
     }
    },
    "covered": 3,
@@ -214,8 +214,8 @@
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 7,
-     "prob_over": 0.4735
+     "n_books": 8,
+     "prob_over": 0.475
     },
     "reb": {
      "line": 5.5,
@@ -224,7 +224,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4918
+     "prob_over": 0.481
     },
     "ast": {
      "line": 3.5,
@@ -258,8 +258,8 @@
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 7,
-     "prob_over": 0.4639
+     "n_books": 8,
+     "prob_over": 0.4659
     },
     "reb": {
      "line": 9.5,
@@ -268,7 +268,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 8,
-     "prob_over": 0.4652
+     "prob_over": 0.4644
     },
     "ast": {
      "line": 6.5,
@@ -276,8 +276,8 @@
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 8,
-     "prob_over": 0.5079
+     "n_books": 9,
+     "prob_over": 0.511
     }
    },
    "covered": 3,
@@ -302,8 +302,8 @@
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 7,
-     "prob_over": 0.4855
+     "n_books": 8,
+     "prob_over": 0.4849
     },
     "reb": {
      "line": 7.5,
@@ -311,8 +311,8 @@
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 7,
-     "prob_over": 0.4348
+     "n_books": 8,
+     "prob_over": 0.4494
     },
     "ast": {
      "line": 3.5,
@@ -321,7 +321,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4549
+     "prob_over": 0.4561
     }
    },
    "covered": 3,

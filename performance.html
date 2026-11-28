@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- SITE BUILD v47 -- bump this and the install.sh site check together -->
+<!-- SITE BUILD v49 -- bump this and the install.sh site check together -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharpz Basketball — performance</title>
@@ -381,6 +381,7 @@ const SPLIT_TABS = [
   { key: 'effmargin',  label: 'RATING EDGE' },
   { key: 'confidence', label: 'CONFIDENCE' },
   { key: 'week',       label: 'BY WEEK' },
+  { key: 'homeedge',   label: 'HOME EDGE' },
   { key: 'venue',      label: 'VENUE' },
   { key: 'tier',       label: 'CONF TIER' },
   { key: 'league',     label: 'CONFERENCE' },
@@ -389,6 +390,32 @@ const SPLIT_TABS = [
 // its own. Thirty-three rows where every floor is unreachable is not
 // a table, it is a list of sample sizes.
 const TINY_N = 10;
+// KenPom's conference codes, spelled out. The table is unreadable
+// without them -- BSth and BSky and SB are three different leagues
+// and nothing on the row says so.
+const CONF_NAME = {
+  ACC: 'Atlantic Coast', B10: 'Big Ten', B12: 'Big 12',
+  SEC: 'Southeastern', BE: 'Big East', P12: 'Pac-12',
+  A10: 'Atlantic 10', Amer: 'American Athletic',
+  MWC: 'Mountain West', WCC: 'West Coast',
+  MVC: 'Missouri Valley', CUSA: 'Conference USA',
+  MAC: 'Mid-American', SB: 'Sun Belt', SC: 'Southern (SoCon)',
+  CAA: 'Coastal Athletic', Horz: 'Horizon', Ivy: 'Ivy League',
+  MAAC: 'Metro Atlantic', MC: 'Metro Atlantic',
+  Pat: 'Patriot League', PL: 'Patriot League',
+  AE: 'America East', ASun: 'ASUN', BSky: 'Big Sky',
+  BSth: 'Big South', BW: 'Big West', MEAC: 'Mid-Eastern Athletic',
+  NEC: 'Northeast', OVC: 'Ohio Valley', Slnd: 'Southland',
+  Sum: 'Summit League', SWAC: 'Southwestern Athletic',
+  UAC: 'United Athletic', WAC: 'Western Athletic',
+  Ind: 'Independent',
+};
+function confLabel(k) {
+  if (k === '?') return 'unrated';
+  const full = CONF_NAME[k];
+  return full ? `${k} <span style="font-weight: 400; color: var(--dim);
+    font-size: 11px">${full}</span>` : k;
+}
 const CUT_NOTE = {
   margin: 'The number we published, home floor included.',
   effmargin: 'The same cut with the home floor removed, so a home 7 '
@@ -397,6 +424,11 @@ const CUT_NOTE = {
   confidence: 'The band each pick was published in.',
   week: 'Weeks from the season opener, so the buckets track how far '
     + 'the ratings have matured rather than which Monday it was.',
+  homeedge: 'Where the rating edge sits, not who we picked. A point '
+    + 'of rating edge is worth 1.28 to a home favourite and only 0.62 '
+    + 'to a home underdog (differ at p = 0.004) -- while at a neutral '
+    + 'site the same split is 0.90 against 0.74 and does not differ. '
+    + 'The home edge is right in level and wrong in shape.',
   venue: 'Thin and seasonal right now: a third of November is '
     + 'tournament basketball, and that share goes to almost nothing '
     + 'in conference play.',
@@ -465,9 +497,10 @@ function renderSplits() {
       color: ${m.key === METRIC ? '#0A0D12'
         : (m.on ? 'var(--mid)' : 'var(--dim)')};
       opacity: ${m.on ? 1 : .45}">${m.label}</button>`).join('');
+  const label = r => (SPLIT === 'league'
+    ? confLabel(r.key) : esc(r.key === '?' ? 'unrated' : r.key));
   const line = r => {
-    const nm = `<div class="catname">${esc(
-      r.key === '?' ? 'unrated' : r.key)}</div>`;
+    const nm = `<div class="catname">${label(r)}</div>`;
     if (METRIC === 'margin') {
       const z = r.bias_z, flag = z !== null && z !== undefined
         && Math.abs(z) > 2;
@@ -497,7 +530,7 @@ function renderSplits() {
   // that cleared their floor, so the two tables cannot be confused.
   const thin = r => `<div class="catrow">
       <div class="catname" style="font-weight: 500; color: var(--mid)">${
-        esc(r.key === '?' ? 'unrated' : r.key)}</div>
+        label(r)}</div>
       <div class="catn mono" style="color: var(--dim)">${r.n}</div>
       <div class="catc mono" style="color: var(--dim)">${pc(r.rate)}</div>
       <div class="catc mono" style="opacity: .55; color: ${
@@ -550,7 +583,7 @@ function renderSplits() {
       color: var(--dim); margin-top: 12px; line-height: 1.7;
       max-width: 62ch">${tiny.length} not listed, with fewer than
       ${TINY_N} picks each: ${tiny.slice().sort((a, b) => b.n - a.n)
-        .map(r => esc(r.key === '?' ? 'unrated' : r.key) + ' ' + r.n)
+        .map(r => (CONF_NAME[r.key] || esc(r.key)) + ' ' + r.n)
         .join(', ')}. At those sizes the gap needed runs from
       ${Math.round(Math.min(...tiny.map(r => r.mde)))} points to over
       100 -- and a gap cannot exceed 100 -- so no performance at all
