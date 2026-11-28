@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T11:23:49.955595-05:00",
+ "generated": "2026-11-28T11:25:17.311892-05:00",
  "day": "20261128",
  "source": "Covers.com",
  "counts": {
@@ -189,7 +189,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4651
+     "prob_over": 0.4648
     }
    },
    "covered": 3,
@@ -215,7 +215,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4684
+     "prob_over": 0.4674
     },
     "reb": {
      "line": 5.5,
@@ -224,7 +224,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4965
+     "prob_over": 0.4951
     },
     "ast": {
      "line": 3.5,
@@ -233,7 +233,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.5145
+     "prob_over": 0.516
     }
    },
    "covered": 3,
@@ -259,7 +259,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.467
+     "prob_over": 0.4657
     },
     "reb": {
      "line": 9.5,
@@ -268,7 +268,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4613
+     "prob_over": 0.4617
     },
     "ast": {
      "line": 6.5,
@@ -303,7 +303,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4781
+     "prob_over": 0.4858
     },
     "reb": {
      "line": 6.5,
@@ -321,7 +321,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4531
+     "prob_over": 0.4527
     }
    },
    "covered": 3,
