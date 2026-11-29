@@ -1,7 +1,7 @@
 {
  "day": "20261129",
- "build": "2026-11-28c",
- "generated": "2026-11-29T00:06:00-05:00",
+ "build": "2026-11-29f",
+ "generated": "2026-11-29T00:27:18-05:00",
  "reliability": {
   "misses": 0.483,
   "share": 0.423,
@@ -190,7 +190,54 @@
  },
  "pra": [],
  "points_threes": [],
- "picks": [],
+ "picks": [
+  {
+   "player": "nickeil alexanderwalker",
+   "team": "ATL",
+   "opp": "NY",
+   "market": "pts",
+   "side": "under",
+   "zs": 0.588,
+   "base": 18.8,
+   "mins": 31.0,
+   "why": "soft from three; NY drtg -3.4 vs last season; that zone is 42% of his fit",
+   "parts": {
+    "drift": -3.4000000000000057,
+    "w_now": 0.2,
+    "via_w": 0.419,
+    "via_share": 0.526,
+    "three_att": 10.1,
+    "thin_zone": false
+   },
+   "via": "three",
+   "mpg_raw": 31.6,
+   "min_cut": 0.6,
+   "blowout_risk": 0.1703,
+   "tier": "main",
+   "sd": 8.1,
+   "sd_n": 18,
+   "g": 18,
+   "corroborated": false,
+   "line": 20.0,
+   "call": {
+    "side": "under",
+    "p": 0.5831,
+    "p_over": 0.4169,
+    "dist": "normal",
+    "tier": "main",
+    "need": 0.5275,
+    "buffer": 0.03,
+    "clears": true,
+    "margin": 0.0556
+   },
+   "p": 0.5831,
+   "edge": 0.0556,
+   "claim": [
+    "NY",
+    "three"
+   ]
+  }
+ ],
  "goto": [
   {
    "player": "james harden",
@@ -226,6 +273,7 @@
    "why": "MIA allows 29.6 ast/100 (+1.37 after shrinking to 49% reliability)",
    "zs_raw": 1.251,
    "zs": 0.611,
+   "shown": true,
    "goto": 0.981,
    "goto_why": "13% blowout risk, 0.8m already off the minutes"
   },
@@ -270,6 +318,7 @@
    "why": "soft from three; NO drtg -2.5 vs last season",
    "zs_raw": 2.337,
    "zs": 2.337,
+   "shown": true,
    "goto": 0.964,
    "goto_why": "24% blowout risk, 0.8m already off the minutes"
   },
@@ -314,6 +363,7 @@
    "why": "soft from three; BOS drtg -2.2 vs last season",
    "zs_raw": 2.056,
    "zs": 2.056,
+   "shown": true,
    "goto": 0.858,
    "goto_why": "15% blowout risk, 0.5m already off the minutes"
   },
@@ -351,6 +401,7 @@
    "why": "ORL allows 29.0 ast/100 (+1.00 after shrinking to 49% reliability)",
    "zs_raw": 0.938,
    "zs": 0.458,
+   "shown": true,
    "goto": 0.728,
    "goto_why": "15% blowout risk, 0.5m already off the minutes"
   },
@@ -388,6 +439,7 @@
    "why": "GS allows 29.0 ast/100 (+0.99 after shrinking to 49% reliability)",
    "zs_raw": 0.932,
    "zs": 0.455,
+   "shown": true,
    "goto": 0.725,
    "goto_why": "13% blowout risk, 0.9m already off the minutes"
   }

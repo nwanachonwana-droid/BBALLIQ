@@ -1,7 +1,7 @@
 {
- "logged": 101,
+ "logged": 102,
  "graded": 97,
- "pending": 2,
+ "pending": 3,
  "unlocks_at": 30,
  "to_go": 0,
  "by_tier": {
@@ -51,9 +51,10 @@
   "20261124",
   "20261125",
   "20261127",
-  "20261128"
+  "20261128",
+  "20261129"
  ],
- "generated": "2026-11-29T00:06:02.238822-05:00",
+ "generated": "2026-11-29T00:27:20.463116-05:00",
  "record": "44-53",
  "wins": 44,
  "losses": 53,
@@ -69,9 +70,9 @@
   "units": -16.305,
   "roi_pct": -12.54,
   "win_pct": 45.4,
-  "logged": 134,
+  "logged": 135,
   "graded": 130,
-  "pending": 2
+  "pending": 3
  },
  "voided": 2,
  "picks": [
@@ -3262,6 +3263,32 @@
    "actual": 6,
    "units": 0.9090909090909091,
    "graded_at": "2026-11-29T00:05:49.156483-05:00",
+   "surface": null,
+   "status": null,
+   "grade": null,
+   "p_mine": null,
+   "clv": null
+  },
+  {
+   "day": "20261129",
+   "tier": "board",
+   "subject": "nickeil alexanderwalker",
+   "team": "ATL",
+   "opp": "NY",
+   "market": "points",
+   "side": "under",
+   "line": 20.0,
+   "odds": -110,
+   "proj": 18.8,
+   "z": 0.588,
+   "why": "soft from three; NY drtg -3.4 vs last season; that zone is 42% of his fit",
+   "build": "2026-11-29f",
+   "unpriced": false,
+   "logged_at": "2026-11-29T00:27:18.286850-05:00",
+   "result": null,
+   "actual": null,
+   "units": null,
+   "graded_at": null,
    "surface": null,
    "status": null,
    "grade": null,
