@@ -1,5 +1,5 @@
 {
- "build": "2026-11-28r",
+ "build": "2026-11-30a",
  "day": "20261130",
  "gate": 0.6,
  "picks": [
@@ -23,7 +23,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -45,7 +45,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -67,7 +67,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -89,7 +89,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -111,7 +111,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (29% away, 7g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -133,7 +133,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -155,7 +155,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -177,7 +177,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   },
   {
    "day": "20261130",
@@ -199,7 +199,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-28r"
+   "build": "2026-11-30a"
   }
  ],
  "picks_all": 9,
@@ -295,9 +295,9 @@
     "m_rate": 0.6,
     "e_n": 15,
     "mae": 8.6,
-    "bias": 3.5,
-    "bias_sd": 10.1,
-    "bias_z": 1.35
+    "bias": 1.8,
+    "bias_sd": 10.6,
+    "bias_z": 0.64
    },
    {
     "key": "SC",
@@ -314,9 +314,9 @@
     "m_rate": 0.5,
     "e_n": 24,
     "mae": 9.5,
-    "bias": 0.7,
-    "bias_sd": 12.1,
-    "bias_z": 0.29
+    "bias": 3.1,
+    "bias_sd": 11.7,
+    "bias_z": 1.27
    },
    {
     "key": "NEC",
@@ -333,9 +333,9 @@
     "m_rate": 0.5714,
     "e_n": 7,
     "mae": 4.4,
-    "bias": 0.3,
-    "bias_sd": 5.9,
-    "bias_z": 0.15
+    "bias": 1.2,
+    "bias_sd": 5.8,
+    "bias_z": 0.54
    },
    {
     "key": "MWC",
@@ -352,9 +352,9 @@
     "m_rate": 0.5385,
     "e_n": 26,
     "mae": 9.8,
-    "bias": 1.0,
-    "bias_sd": 12.6,
-    "bias_z": 0.39
+    "bias": 1.5,
+    "bias_sd": 12.5,
+    "bias_z": 0.61
    },
    {
     "key": "SB",
@@ -371,9 +371,9 @@
     "m_rate": 0.4783,
     "e_n": 23,
     "mae": 9.1,
-    "bias": 2.9,
-    "bias_sd": 11.8,
-    "bias_z": 1.17
+    "bias": 2.2,
+    "bias_sd": 12.0,
+    "bias_z": 0.89
    },
    {
     "key": "PL",
@@ -390,9 +390,9 @@
     "m_rate": 0.6,
     "e_n": 15,
     "mae": 9.2,
-    "bias": 2.3,
-    "bias_sd": 11.2,
-    "bias_z": 0.78
+    "bias": 1.4,
+    "bias_sd": 11.4,
+    "bias_z": 0.48
    },
    {
     "key": "P12",
@@ -409,9 +409,9 @@
     "m_rate": 0.641,
     "e_n": 39,
     "mae": 11.2,
-    "bias": 1.4,
+    "bias": 1.8,
     "bias_sd": 14.5,
-    "bias_z": 0.61
+    "bias_z": 0.76
    },
    {
     "key": "BE",
@@ -428,9 +428,9 @@
     "m_rate": 0.6667,
     "e_n": 27,
     "mae": 10.9,
-    "bias": 2.5,
-    "bias_sd": 12.8,
-    "bias_z": 1.03
+    "bias": 3.0,
+    "bias_sd": 12.7,
+    "bias_z": 1.23
    },
    {
     "key": "CAA",
@@ -447,9 +447,9 @@
     "m_rate": 0.5172,
     "e_n": 29,
     "mae": 9.0,
-    "bias": 0.0,
-    "bias_sd": 12.0,
-    "bias_z": 0.02
+    "bias": -1.3,
+    "bias_sd": 11.9,
+    "bias_z": -0.59
    },
    {
     "key": "SEC",
@@ -466,9 +466,9 @@
     "m_rate": 0.4643,
     "e_n": 56,
     "mae": 8.6,
-    "bias": -1.5,
-    "bias_sd": 11.1,
-    "bias_z": -1.03
+    "bias": -0.8,
+    "bias_sd": 11.2,
+    "bias_z": -0.54
    },
    {
     "key": "Amer",
@@ -485,9 +485,9 @@
     "m_rate": 0.5143,
     "e_n": 35,
     "mae": 8.9,
-    "bias": 0.0,
+    "bias": -1.0,
     "bias_sd": 11.2,
-    "bias_z": 0.01
+    "bias_z": -0.52
    },
    {
     "key": "AE",
@@ -504,9 +504,9 @@
     "m_rate": 0.5455,
     "e_n": 11,
     "mae": 10.1,
-    "bias": -1.6,
-    "bias_sd": 11.6,
-    "bias_z": -0.45
+    "bias": -0.8,
+    "bias_sd": 11.7,
+    "bias_z": -0.22
    },
    {
     "key": "MAC",
@@ -523,9 +523,9 @@
     "m_rate": 0.5385,
     "e_n": 26,
     "mae": 9.8,
-    "bias": -0.2,
+    "bias": -0.5,
     "bias_sd": 13.3,
-    "bias_z": -0.06
+    "bias_z": -0.19
    },
    {
     "key": "ACC",
@@ -542,9 +542,9 @@
     "m_rate": 0.5238,
     "e_n": 63,
     "mae": 11.3,
-    "bias": 1.0,
+    "bias": 1.2,
     "bias_sd": 14.1,
-    "bias_z": 0.54
+    "bias_z": 0.66
    },
    {
     "key": "MC",
@@ -580,9 +580,9 @@
     "m_rate": 0.4,
     "e_n": 5,
     "mae": 10.4,
-    "bias": 5.5,
-    "bias_sd": 13.4,
-    "bias_z": 0.93
+    "bias": -4.9,
+    "bias_sd": 13.7,
+    "bias_z": -0.81
    },
    {
     "key": "A10",
@@ -599,9 +599,9 @@
     "m_rate": 0.5306,
     "e_n": 49,
     "mae": 10.0,
-    "bias": 3.4,
-    "bias_sd": 11.9,
-    "bias_z": 2.02
+    "bias": 1.7,
+    "bias_sd": 12.2,
+    "bias_z": 0.97
    },
    {
     "key": "CUSA",
@@ -637,9 +637,9 @@
     "m_rate": 0.4815,
     "e_n": 27,
     "mae": 10.2,
-    "bias": 0.4,
-    "bias_sd": 12.6,
-    "bias_z": 0.18
+    "bias": 1.1,
+    "bias_sd": 12.5,
+    "bias_z": 0.45
    },
    {
     "key": "B12",
@@ -656,9 +656,9 @@
     "m_rate": 0.4565,
     "e_n": 46,
     "mae": 10.4,
-    "bias": -0.8,
-    "bias_sd": 12.8,
-    "bias_z": -0.4
+    "bias": -0.5,
+    "bias_sd": 12.9,
+    "bias_z": -0.27
    },
    {
     "key": "B10",
@@ -675,9 +675,9 @@
     "m_rate": 0.6154,
     "e_n": 65,
     "mae": 12.2,
-    "bias": 3.6,
-    "bias_sd": 15.0,
-    "bias_z": 1.95
+    "bias": 2.7,
+    "bias_sd": 15.2,
+    "bias_z": 1.44
    },
    {
     "key": "Ivy",
@@ -694,9 +694,9 @@
     "m_rate": 0.5789,
     "e_n": 19,
     "mae": 9.4,
-    "bias": -3.7,
-    "bias_sd": 10.7,
-    "bias_z": -1.52
+    "bias": -0.9,
+    "bias_sd": 11.3,
+    "bias_z": -0.34
    },
    {
     "key": "UAC",
@@ -713,9 +713,9 @@
     "m_rate": 0.3,
     "e_n": 10,
     "mae": 8.1,
-    "bias": -7.0,
-    "bias_sd": 6.4,
-    "bias_z": -3.45
+    "bias": -2.3,
+    "bias_sd": 9.5,
+    "bias_z": -0.77
    },
    {
     "key": "Slnd",
@@ -732,9 +732,9 @@
     "m_rate": 0.3333,
     "e_n": 9,
     "mae": 6.9,
-    "bias": -2.9,
-    "bias_sd": 8.4,
-    "bias_z": -1.03
+    "bias": -3.5,
+    "bias_sd": 8.1,
+    "bias_z": -1.31
    },
    {
     "key": "MVC",
@@ -751,9 +751,9 @@
     "m_rate": 0.35,
     "e_n": 20,
     "mae": 8.5,
-    "bias": -3.4,
-    "bias_sd": 9.4,
-    "bias_z": -1.61
+    "bias": -3.9,
+    "bias_sd": 9.1,
+    "bias_z": -1.88
    },
    {
     "key": "Horz",
@@ -770,9 +770,9 @@
     "m_rate": 0.2778,
     "e_n": 18,
     "mae": 11.3,
-    "bias": -4.3,
-    "bias_sd": 13.4,
-    "bias_z": -1.35
+    "bias": -6.5,
+    "bias_sd": 12.4,
+    "bias_z": -2.23
    },
    {
     "key": "BSky",
@@ -789,9 +789,9 @@
     "m_rate": 0.4,
     "e_n": 5,
     "mae": 12.2,
-    "bias": -4.5,
-    "bias_sd": 14.8,
-    "bias_z": -0.68
+    "bias": -2.3,
+    "bias_sd": 15.4,
+    "bias_z": -0.33
    },
    {
     "key": "BW",
@@ -808,9 +808,9 @@
     "m_rate": 0.375,
     "e_n": 24,
     "mae": 11.6,
-    "bias": -5.7,
-    "bias_sd": 13.4,
-    "bias_z": -2.09
+    "bias": -3.8,
+    "bias_sd": 14.1,
+    "bias_z": -1.31
    },
    {
     "key": "MEAC",
@@ -846,9 +846,9 @@
     "m_rate": 0.4545,
     "e_n": 11,
     "mae": 11.7,
-    "bias": -0.7,
+    "bias": -1.4,
     "bias_sd": 14.3,
-    "bias_z": -0.16
+    "bias_z": -0.33
    },
    {
     "key": "ASun",
@@ -865,9 +865,9 @@
     "m_rate": 0.1429,
     "e_n": 7,
     "mae": 11.4,
-    "bias": -2.0,
-    "bias_sd": 13.1,
-    "bias_z": -0.4
+    "bias": -8.9,
+    "bias_sd": 9.2,
+    "bias_z": -2.57
    },
    {
     "key": "OVC",
@@ -884,7 +884,7 @@
     "m_rate": 0.5,
     "e_n": 2,
     "mae": 2.2,
-    "bias": -2.2,
+    "bias": -1.4,
     "bias_sd": null,
     "bias_z": null
    }
@@ -905,9 +905,9 @@
     "m_rate": 0.625,
     "e_n": 64,
     "mae": 9.4,
-    "bias": -0.1,
+    "bias": 0.1,
     "bias_sd": 12.2,
-    "bias_z": -0.08
+    "bias_z": 0.08
    },
    {
     "key": "home",
@@ -943,9 +943,9 @@
     "m_rate": 0.4545,
     "e_n": 209,
     "mae": 9.2,
-    "bias": -0.5,
-    "bias_sd": 11.6,
-    "bias_z": -0.64
+    "bias": -1.0,
+    "bias_sd": 11.5,
+    "bias_z": -1.29
    }
   ],
   "margin": [
@@ -983,9 +983,9 @@
     "m_rate": 0.5475,
     "e_n": 221,
     "mae": 9.0,
-    "bias": -1.0,
+    "bias": 0.5,
     "bias_sd": 11.4,
-    "bias_z": -1.26
+    "bias_z": 0.69
    },
    {
     "key": "10-20",
@@ -1002,9 +1002,9 @@
     "m_rate": 0.5272,
     "e_n": 184,
     "mae": 10.2,
-    "bias": 1.4,
+    "bias": 1.5,
     "bias_sd": 12.8,
-    "bias_z": 1.54
+    "bias_z": 1.59
    },
    {
     "key": "5-10",
@@ -1021,9 +1021,9 @@
     "m_rate": 0.4062,
     "e_n": 224,
     "mae": 10.2,
-    "bias": -1.3,
-    "bias_sd": 12.6,
-    "bias_z": -1.51
+    "bias": -3.2,
+    "bias_sd": 12.2,
+    "bias_z": -3.9
    }
   ],
   "effmargin": [
@@ -1042,9 +1042,9 @@
     "m_rate": 0.549,
     "e_n": 153,
     "mae": 9.8,
-    "bias": 2.4,
+    "bias": 2.1,
     "bias_sd": 12.3,
-    "bias_z": 2.44
+    "bias_z": 2.07
    },
    {
     "key": "20+",
@@ -1080,9 +1080,9 @@
     "m_rate": 0.493,
     "e_n": 213,
     "mae": 10.1,
-    "bias": 0.0,
-    "bias_sd": 12.6,
-    "bias_z": 0.03
+    "bias": -0.7,
+    "bias_sd": 12.5,
+    "bias_z": -0.85
    },
    {
     "key": "0-5",
@@ -1099,9 +1099,9 @@
     "m_rate": 0.4626,
     "e_n": 294,
     "mae": 9.6,
-    "bias": -1.9,
+    "bias": -1.5,
     "bias_sd": 11.9,
-    "bias_z": -2.73
+    "bias_z": -2.11
    }
   ],
   "confidence": [
@@ -1122,7 +1122,7 @@
     "mae": 10.3,
     "bias": 2.6,
     "bias_sd": 12.8,
-    "bias_z": 2.91
+    "bias_z": 2.89
    },
    {
     "key": "under 60",
@@ -1139,9 +1139,9 @@
     "m_rate": 0.5833,
     "e_n": 96,
     "mae": 8.4,
-    "bias": -0.2,
+    "bias": 0.5,
     "bias_sd": 11.0,
-    "bias_z": -0.2
+    "bias_z": 0.47
    },
    {
     "key": "60-70",
@@ -1158,9 +1158,9 @@
     "m_rate": 0.5,
     "e_n": 168,
     "mae": 9.6,
-    "bias": -1.4,
+    "bias": -0.2,
     "bias_sd": 11.8,
-    "bias_z": -1.56
+    "bias_z": -0.26
    },
    {
     "key": "80-90",
@@ -1177,9 +1177,9 @@
     "m_rate": 0.479,
     "e_n": 119,
     "mae": 11.3,
-    "bias": 0.7,
+    "bias": 0.1,
     "bias_sd": 13.8,
-    "bias_z": 0.54
+    "bias_z": 0.06
    },
    {
     "key": "70-80",
@@ -1196,9 +1196,9 @@
     "m_rate": 0.3949,
     "e_n": 157,
     "mae": 10.2,
-    "bias": -1.6,
-    "bias_sd": 12.6,
-    "bias_z": -1.56
+    "bias": -3.4,
+    "bias_sd": 12.3,
+    "bias_z": -3.48
    }
   ],
   "week": [
@@ -1217,9 +1217,9 @@
     "m_rate": 0.5116,
     "e_n": 43,
     "mae": 9.0,
-    "bias": 0.1,
+    "bias": -0.5,
     "bias_sd": 11.3,
-    "bias_z": 0.03
+    "bias_z": -0.26
    },
    {
     "key": "week 3",
@@ -1236,9 +1236,9 @@
     "m_rate": 0.5217,
     "e_n": 230,
     "mae": 11.1,
-    "bias": 1.4,
-    "bias_sd": 13.7,
-    "bias_z": 1.56
+    "bias": 0.4,
+    "bias_sd": 13.8,
+    "bias_z": 0.48
    },
    {
     "key": "week 4",
@@ -1255,9 +1255,9 @@
     "m_rate": 0.5061,
     "e_n": 330,
     "mae": 9.7,
-    "bias": -0.2,
+    "bias": 0.1,
     "bias_sd": 12.3,
-    "bias_z": -0.28
+    "bias_z": 0.13
    },
    {
     "key": "week 2",
@@ -1274,9 +1274,9 @@
     "m_rate": 0.4722,
     "e_n": 144,
     "mae": 9.3,
-    "bias": -1.1,
+    "bias": -0.6,
     "bias_sd": 11.5,
-    "bias_z": -1.14
+    "bias_z": -0.67
    }
   ],
   "tier": [
@@ -1295,9 +1295,9 @@
     "m_rate": 0.4,
     "e_n": 5,
     "mae": 10.4,
-    "bias": 5.5,
-    "bias_sd": 13.4,
-    "bias_z": 0.93
+    "bias": -4.9,
+    "bias_sd": 13.7,
+    "bias_z": -0.81
    },
    {
     "key": "mid major",
@@ -1314,9 +1314,9 @@
     "m_rate": 0.5146,
     "e_n": 309,
     "mae": 10.3,
-    "bias": 0.4,
+    "bias": 0.3,
     "bias_sd": 12.9,
-    "bias_z": 0.49
+    "bias_z": 0.35
    },
    {
     "key": "high major",
@@ -1335,7 +1335,7 @@
     "mae": 10.6,
     "bias": 1.0,
     "bias_sd": 13.3,
-    "bias_z": 1.0
+    "bias_z": 1.03
    },
    {
     "key": "low major",
@@ -1352,9 +1352,9 @@
     "m_rate": 0.4644,
     "e_n": 239,
     "mae": 9.2,
-    "bias": -0.9,
+    "bias": -1.0,
     "bias_sd": 11.4,
-    "bias_z": -1.22
+    "bias_z": -1.29
    }
   ],
   "homeedge": [
@@ -1373,9 +1373,9 @@
     "m_rate": 0.6495,
     "e_n": 97,
     "mae": 9.3,
-    "bias": 0.7,
+    "bias": 0.9,
     "bias_sd": 11.8,
-    "bias_z": 0.59
+    "bias_z": 0.74
    },
    {
     "key": "home favoured",
@@ -1411,16 +1411,16 @@
     "m_rate": 0.4545,
     "e_n": 209,
     "mae": 9.2,
-    "bias": -0.5,
-    "bias_sd": 11.6,
-    "bias_z": -0.64
+    "bias": -1.0,
+    "bias_sd": 11.5,
+    "bias_z": -1.29
    }
   ]
  },
  "margin": {
   "n": 747,
   "mae": 10.0,
-  "bias": 0.1,
+  "bias": 0.0,
   "within5": 0.308,
   "within10": 0.577
  },
