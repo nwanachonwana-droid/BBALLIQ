@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- SITE BUILD v49 -- bump this and the install.sh site check together -->
+<!-- SITE BUILD v50 -- bump this and the install.sh site check together -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharpz Basketball — performance</title>
@@ -440,6 +440,19 @@ const CUT_NOTE = {
     + 'picks, cut on league rating -- never on results. Individually '
     + 'no conference can be called; pooled this way they can.',
 };
+// Some cut notes are advice about the WON tab and are wrong on the
+// MARGIN tab -- conference cannot clear a win-rate floor but can
+// clear a bias floor, so telling the reader to go elsewhere is the
+// opposite of what the numbers say there.
+const CUT_NOTE_MARGIN = {
+  league: 'Conferences CAN clear here even though they cannot on the '
+    + 'WON tab: a bias floor at twenty games is about 8 points, a '
+    + 'win-rate floor is 26. This is the one cut where the margin '
+    + 'view sees something the win view structurally cannot.',
+  venue: 'Still seasonal -- a third of November is tournament '
+    + 'basketball -- but bias needs far less data than a win rate, so '
+    + 'these three are readable where their win rates are not.',
+};
 let SPLITS = null, SPLIT = 'margin', METRIC = 'won';
 
 function hasMargin() {
@@ -447,7 +460,31 @@ function hasMargin() {
     .some(r => r.bias !== null && r.bias !== undefined));
 }
 
+// EACH METRIC HAS ITS OWN FLOOR, and they are nothing alike.
+//
+// A win-rate gap needs 2.80*sqrt(p(1-p)/n): 26 points at n=20, so a
+// small conference can never clear it. A margin bias needs
+// 2.80*sd/sqrt(n) with sd about 12.8: 8 points at the same n. Bias
+// is a continuous measurement and win/loss throws almost all of
+// that information away.
+//
+// The margin table was filtering on the WIN-RATE floor, so when
+// nothing cleared that -- which is most cuts -- it emptied out and
+// said "no group has separated itself", about a test it had not
+// run. Every margin result was hidden behind a criterion from the
+// other tab.
+function biasMde(r) {
+  const n = r.e_n || r.n;
+  if (!n || r.bias_sd === null || r.bias_sd === undefined) return null;
+  return 2.80 * r.bias_sd / Math.sqrt(n);
+}
 function callable(r) {
+  if (METRIC === 'margin') {
+    if (r.bias === null || r.bias === undefined) return false;
+    const m = biasMde(r);
+    if (m === null) return (r.e_n || r.n) >= 40;
+    return Math.abs(r.bias) >= m;
+  }
   if (r.mde === null || r.mde === undefined) return r.n >= 40;
   return Math.abs(r.gap * 100) >= r.mde;
 }
@@ -463,9 +500,14 @@ function renderSplits() {
   const tiny = rest.filter(r => r.n < TINY_N);
   const small = rest.filter(r => r.n >= TINY_N);
   if (METRIC === 'margin') {
-    big.sort((a, b) => (b.bias === null || b.bias === undefined ? -1e9
-      : b.bias) - (a.bias === null || a.bias === undefined ? -1e9
-      : a.bias));
+    // BOTH lists. The thin table is where most margin groups land
+    // at this sample, so leaving it unsorted buries the ranking the
+    // tab exists to show.
+    const byBias = (a, b) =>
+      (b.bias === null || b.bias === undefined ? -1e9 : b.bias)
+      - (a.bias === null || a.bias === undefined ? -1e9 : a.bias);
+    big.sort(byBias);
+    small.sort(byBias);
   } else {
     big.sort((a, b) => b.gap - a.gap);
   }
@@ -528,7 +570,24 @@ function renderSplits() {
   // "which way is this leaning" is worth answering even where the
   // answer cannot be called. Full strength is reserved for the rows
   // that cleared their floor, so the two tables cannot be confused.
-  const thin = r => `<div class="catrow">
+  const thin = r => {
+    if (METRIC === 'margin') {
+      const m = biasMde(r);
+      return `<div class="catrow">
+        <div class="catname" style="font-weight: 500; color: var(--mid)">${
+          label(r)}</div>
+        <div class="catn mono" style="color: var(--dim)">${
+          r.e_n || r.n}</div>
+        <div class="catc mono" style="color: var(--dim)">${
+          (r.m_rate === null || r.m_rate === undefined)
+            ? '--' : pc(r.m_rate)}</div>
+        <div class="catc mono" style="opacity: .55; color: ${
+          (r.bias || 0) > 0 ? 'var(--win)' : 'var(--loss)'}">${
+          pts(r.bias)}</div>
+        <div class="catc mono" style="color: var(--dim)">${
+          m === null ? '--' : m.toFixed(1)}</div></div>`;
+    }
+    return `<div class="catrow">
       <div class="catname" style="font-weight: 500; color: var(--mid)">${
         label(r)}</div>
       <div class="catn mono" style="color: var(--dim)">${r.n}</div>
@@ -538,6 +597,7 @@ function renderSplits() {
       <div class="catc mono" style="color: var(--dim)">${
         r.mde === null || r.mde === undefined ? '--'
           : r.mde.toFixed(1)}</div></div>`;
+  };
   el.innerHTML = `
     <h3 class="arch" style="font-weight: 800; font-size: 20px;
         letter-spacing: -0.5px; margin: 30px 0 10px">Where it is sharpest</h3>
@@ -547,7 +607,8 @@ function renderSplits() {
       ${metricTabs}</div>
     <div class="mono" style="font-size: 11px; color: var(--dim);
          margin-bottom: 10px; line-height: 1.7; max-width: 62ch">${
-      esc(CUT_NOTE[SPLIT] || '')}</div>
+      esc((METRIC === 'margin' && CUT_NOTE_MARGIN[SPLIT])
+          || CUT_NOTE[SPLIT] || '')}</div>
     <div class="mono" style="font-size: 11px; color: var(--dim);
          margin-bottom: 8px; line-height: 1.7; max-width: 62ch">${
       METRIC === 'margin' ? `Ranked on BIAS -- the mean signed miss in
@@ -557,9 +618,17 @@ function renderSplits() {
       : `Ranked on GAP -- won minus claimed. Only groups whose gap
       clears their own detection floor appear here; the rest are
       below, with the gap each would have needed.`}</div>
+    ${METRIC !== 'margin' ? '' : `<div class="mono" style="font-size: 11px;
+      color: var(--dim); margin-bottom: 8px; line-height: 1.7;
+      max-width: 62ch">A margin bias is a continuous measurement, so
+      it needs far less data than a win rate: about 8 points at 20
+      games against the 26 points a win-rate gap would need, and 2.5
+      points at 200. That is why groups can clear here that cannot
+      clear on the WON tab.</div>`}
     ${!big.length ? `<div class="mono" style="font-size: 12px;
-        color: var(--dim)">No group has separated itself from its own
-        claim yet at this sample.</div>` : `
+        color: var(--dim)">${METRIC === 'margin'
+          ? 'No group shows a margin bias bigger than its own detection floor yet. The groups below are ranked anyway, with the bias each would have needed.'
+          : 'No group has separated itself from its own claim yet at this sample.'}</div>` : `
     <div class="catrow cathead">
       <div class="catname mono">${esc(
         (SPLIT_TABS.find(t => t.key === SPLIT) || {}).label || '')}</div>
@@ -569,14 +638,14 @@ function renderSplits() {
         METRIC === 'margin' ? 'OFF BY' : 'CLAIMED'}</div>
       <div class="catc mono">${METRIC === 'margin' ? 'BIAS' : 'GAP'}</div>
     </div>${big.map(line).join('')}`}
-    ${(!small.length || METRIC === 'margin') ? '' : `
+    ${!small.length ? '' : `
     <div class="mono" style="font-size: 10px; letter-spacing: 1.2px;
       color: var(--dim); margin-top: 22px">TOO SMALL TO CALL</div>
     <div class="catrow cathead" style="margin-top: 4px">
       <div class="catname mono">GROUP</div>
       <div class="catn mono">N</div>
-      <div class="catc mono">WON</div>
-      <div class="catc mono">GAP</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'MADE' : 'WON'}</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'BIAS' : 'GAP'}</div>
       <div class="catc mono">NEEDED</div>
     </div>${small.map(thin).join('')}
     ${!tiny.length ? '' : `<div class="mono" style="font-size: 11px;
@@ -589,11 +658,16 @@ function renderSplits() {
       100 -- and a gap cannot exceed 100 -- so no performance at all
       could separate them from their claim.</div>`}
     <div class="mono" style="font-size: 11px; color: var(--dim);
-      margin-top: 8px; line-height: 1.7; max-width: 62ch">NEEDED is the
-      gap that group would have to show before it could be told apart
-      from its own claim. A gap below it is not a weak result, it is
-      no result -- the sample cannot answer the question either
-      way.</div>`}`;
+      margin-top: 8px; line-height: 1.7; max-width: 62ch">${
+      METRIC === 'margin'
+        ? `NEEDED is the bias in points that group would have to show
+           before it could be told apart from zero. A bias below it is
+           not a weak result, it is no result -- the sample cannot
+           answer the question either way.`
+        : `NEEDED is the gap that group would have to show before it
+           could be told apart from its own claim. A gap below it is
+           not a weak result, it is no result -- the sample cannot
+           answer the question either way.`}</div>`}`;
   el.querySelectorAll('button[data-split]').forEach(b => {
     b.onclick = () => { if (!b.disabled) { SPLIT = b.dataset.split;
       renderSplits(); } };
