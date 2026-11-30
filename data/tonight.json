@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:54:04.540492-05:00",
+ "generated": "2026-11-30T12:14:02.917553-05:00",
  "day": "20261130",
  "source": "Covers.com",
  "counts": {
@@ -225,7 +225,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4897
+     "prob_over": 0.4894
     }
    },
    "covered": 3,
@@ -251,7 +251,7 @@
      "ev_pct": 21.12,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4779
+     "prob_over": 0.4781
     },
     "reb": {
      "line": 4.5,
@@ -260,7 +260,7 @@
      "ev_pct": -6.14,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4404
+     "prob_over": 0.4642
     },
     "ast": {
      "line": 5.5,
@@ -269,7 +269,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.5324
+     "prob_over": 0.532
     }
    },
    "covered": 3,
@@ -357,7 +357,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.4738
+     "prob_over": 0.4685
     }
    },
    "covered": 3,
