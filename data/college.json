@@ -1,5 +1,5 @@
 {
- "build": "2026-11-30a",
+ "build": "2026-11-30b",
  "day": "20261130",
  "gate": 0.6,
  "picks": [
@@ -14,7 +14,7 @@
    "pick": "41",
    "pick_name": "UConn",
    "side": "home",
-   "conf": 0.9992,
+   "conf": 0.9967,
    "below_gate": false,
    "margin": 34.6,
    "exp_home": 88.57,
@@ -23,7 +23,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -36,7 +36,7 @@
    "pick": "338",
    "pick_name": "Kennesaw St",
    "side": "home",
-   "conf": 0.9631,
+   "conf": 0.9389,
    "below_gate": false,
    "margin": 19.7,
    "exp_home": 88.43,
@@ -45,7 +45,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -58,7 +58,7 @@
    "pick": "9",
    "pick_name": "Arizona St",
    "side": "home",
-   "conf": 0.937,
+   "conf": 0.9071,
    "below_gate": false,
    "margin": 16.8,
    "exp_home": 79.84,
@@ -67,7 +67,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (25% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -80,7 +80,7 @@
    "pick": "2277",
    "pick_name": "Hou Christian",
    "side": "home",
-   "conf": 0.9002,
+   "conf": 0.8664,
    "below_gate": false,
    "margin": 14.1,
    "exp_home": 76.62,
@@ -89,7 +89,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (33% away, 3g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -102,7 +102,7 @@
    "pick": "339",
    "pick_name": "Evansville",
    "side": "home",
-   "conf": 0.8103,
+   "conf": 0.7764,
    "below_gate": false,
    "margin": 9.7,
    "exp_home": 73.27,
@@ -111,7 +111,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (29% away, 7g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -124,7 +124,7 @@
    "pick": "93",
    "pick_name": "Murray St",
    "side": "home",
-   "conf": 0.7923,
+   "conf": 0.7594,
    "below_gate": false,
    "margin": 9.0,
    "exp_home": 83.43,
@@ -133,7 +133,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -146,7 +146,7 @@
    "pick": "2623",
    "pick_name": "Missouri St",
    "side": "home",
-   "conf": 0.7878,
+   "conf": 0.7551,
    "below_gate": false,
    "margin": 8.8,
    "exp_home": 73.75,
@@ -155,7 +155,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 5g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "safer",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -168,7 +168,7 @@
    "pick": "147",
    "pick_name": "Montana St",
    "side": "away",
-   "conf": 0.7285,
+   "conf": 0.7005,
    "below_gate": false,
    "margin": -6.7,
    "exp_home": 72.89,
@@ -177,7 +177,7 @@
    "venue_flag": "weak_road",
    "venue_note": "weak road team (0% away, 4g). The paper has this system OVERESTIMATING them by 17.9% (n=58) -- so a pick ON them is the shakier side. Not corrected here: beta=0.0754, p=0.093.",
    "venue_effect": "shakier",
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   },
   {
    "day": "20261130",
@@ -190,7 +190,7 @@
    "pick": "161",
    "pick_name": "FDU",
    "side": "home",
-   "conf": 0.6313,
+   "conf": 0.6141,
    "below_gate": false,
    "margin": 3.7,
    "exp_home": 69.36,
@@ -199,7 +199,7 @@
    "venue_flag": null,
    "venue_note": null,
    "venue_effect": null,
-   "build": "2026-11-30a"
+   "build": "2026-11-30b"
   }
  ],
  "picks_all": 9,
