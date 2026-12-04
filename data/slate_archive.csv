@@ -143,3 +143,4 @@ day,subject,market,side,line,odds,tier,result,actual,units,logged_at,graded_at
 20261201,scottie barnes,points,under,25.5,-110,board,loss,39,-1.0,2026-12-01T07:08:08.174396-05:00,2026-12-02T06:47:45.705525-05:00
 20261202,austin reaves,points,over,21.5,-110,board,loss,19,-1.0,2026-12-02T06:47:58.587135-05:00,2026-12-03T21:49:26.046844-05:00
 20261202,scottie barnes,points,under,24.5,-110,board,,,,2026-12-02T06:47:58.534981-05:00,
+20261203,trae young,points,over,13.5,-110,board,loss,12,-1.0,2026-12-03T21:49:33.562777-05:00,2026-12-04T08:37:20.887496-05:00
