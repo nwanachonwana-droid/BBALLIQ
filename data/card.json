@@ -1,6 +1,6 @@
 {
- "day": "20261204",
- "generated": "2026-12-04T08:37:25.222512-05:00",
+ "day": "20261205",
+ "generated": "2026-12-05T10:57:06.832169-05:00",
  "breakeven": 0.524,
  "max_gap": 0.1,
  "grades_published": false,
@@ -15,7 +15,7 @@
    "mde": 0.048,
    "thin": false,
    "measured": "2026-10-29",
-   "stale_days": 36
+   "stale_days": 37
   },
   "reb": {
    "market": "reb",
@@ -25,7 +25,7 @@
    "mde": 0.132,
    "thin": true,
    "measured": "2026-10-29",
-   "stale_days": 36
+   "stale_days": 37
   },
   "ast": {
    "market": "ast",
@@ -35,7 +35,7 @@
    "mde": 0.216,
    "thin": true,
    "measured": "2026-10-29",
-   "stale_days": 36
+   "stale_days": 37
   },
   "threes": {
    "market": "threes",
@@ -45,7 +45,7 @@
    "mde": 0.151,
    "thin": true,
    "measured": "2026-10-29",
-   "stale_days": 36
+   "stale_days": 37
   },
   "pra": null
  },
