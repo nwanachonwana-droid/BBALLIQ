@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T09:43:04.047074-05:00",
+ "generated": "2026-12-21T09:45:46.754197-05:00",
  "day": "20261221",
  "source": "Covers.com",
  "counts": {
@@ -324,7 +324,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 8,
-     "prob_over": 0.4642
+     "prob_over": 0.466
     },
     "ast": {
      "line": 8.5,
