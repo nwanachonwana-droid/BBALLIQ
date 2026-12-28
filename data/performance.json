@@ -1,6 +1,6 @@
 {
  "build": "2026-12-15c",
- "generated": "2026-12-28T09:09:27-05:00",
+ "generated": "2026-12-28T09:21:39-05:00",
  "beat": 123,
  "graded": 223,
  "mean_z": 0.05,
@@ -55,6 +55,40 @@
    "beat": null,
    "zact": null,
    "p": 0.5244
+  },
+  {
+   "day": "20261228",
+   "rank": 3,
+   "player": "christian braun",
+   "team": "DEN",
+   "opp": "MIN",
+   "market": "pts",
+   "base": 12.1,
+   "mins": 30.9,
+   "zs": 0.424,
+   "actual": null,
+   "min": null,
+   "target": 12,
+   "beat": null,
+   "zact": null,
+   "p": 0.5353
+  },
+  {
+   "day": "20261228",
+   "rank": 4,
+   "player": "devin booker",
+   "team": "PHX",
+   "opp": "GS",
+   "market": "pts",
+   "base": 26.4,
+   "mins": 33.7,
+   "zs": 0.424,
+   "actual": null,
+   "min": null,
+   "target": 26,
+   "beat": null,
+   "zact": null,
+   "p": 0.537
   },
   {
    "day": "20261228",
@@ -4036,10 +4070,7 @@
   }
  ],
  "players_by_market": {
-  "pts": [],
-  "threes": [],
-  "reb": [],
-  "ast": []
+  "pts": []
  },
  "players_totals": {
   "rows": 202,
