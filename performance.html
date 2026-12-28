@@ -209,38 +209,88 @@ function renderCats(picks) {
         flag ? ' !' : ''}</div>
     </div>`;
   };
+  // POINTS ONLY, 2026-12-28. The other markets are retired: an
+  // assist needs a teammate to convert, which is variance the model
+  // cannot see. Relative error on graded legs was points 32%,
+  // assists 41%, rebounds 43%, threes 75%.
+  const P = rows.find(r => /point/i.test(String(
+    r.name || r.market || r.cat || r.label || r.mk || '')));
+  if (!P || !P.n) { el.innerHTML = ''; return; }
+  const n = P.n;
+  const obs = P.obs > 1 ? P.obs / 100 : P.obs;
+  const exp = P.exp == null ? null : (P.exp > 1 ? P.exp / 100 : P.exp);
+  const won = Math.round(obs * n), lost = n - won;
+  const BE = 0.5238, Z = 1.96, ZP = 2.80;
+  // Wilson lower bound: the pessimistic end of the interval, which is
+  // the number that has to clear the price, not the point estimate.
+  const dd = 1 + Z * Z / n, cc = obs + Z * Z / (2 * n);
+  const rr = Z * Math.sqrt(obs * (1 - obs) / n + Z * Z / (4 * n * n));
+  const lo = Math.max(0, (cc - rr) / dd);
+  const gapBE = obs - BE;
+  const need = gapBE > 0
+    ? Math.max(0, Math.ceil(Math.pow(ZP / gapBE, 2) * BE * (1 - BE)) - n)
+    : null;
+  let sd = null, toMark = null;
+  if (exp != null) {
+    const se = Math.sqrt(Math.max(exp * (1 - exp), 1e-12) / n);
+    sd = se ? (obs - exp) / se : 0;
+    if (Math.abs(obs - exp) > 1e-9) {
+      toMark = Math.max(0, Math.ceil(
+        Math.pow(2 / (obs - exp), 2) * exp * (1 - exp)) - n);
+    }
+  }
+  const pcx = v => (v * 100).toFixed(1) + '%';
+  const stat = (v, lab, col) => `<div style="min-width: 92px">
+      <div class="arch" style="font-weight: 800; font-size: 20px;
+           letter-spacing: -0.4px${col ? '; color: ' + col : ''}">${v}</div>
+      <div class="mono lab" style="font-size: 10px; letter-spacing: 1px;
+           color: var(--dim); margin-top: 2px">${lab}</div>
+    </div>`;
+  const claimLine = exp == null ? '' : (Math.abs(sd) >= 2
+    ? `The model claimed ${pcx(exp)} on these picks and hit
+       <b>${pcx(obs)}</b> &mdash; ${Math.abs(sd).toFixed(1)} SD above its
+       own number, past the point where it is out of line rather than
+       bouncing.`
+    : `The model claimed ${pcx(exp)} on these picks and hit
+       <b>${pcx(obs)}</b>. That is ${Math.abs(sd).toFixed(1)} SD above its
+       own number &mdash; ahead of what it promised, but not yet far
+       enough to be sure it is skill rather than a good run.${
+         toMark == null ? '' : ` About ${toMark} more picks at this rate
+         would settle it.`}`);
+  const footLine = lo > BE
+    ? `The floor of this record sits above the &minus;110 breakeven, so
+       the edge holds at the pessimistic end of the interval.`
+    : (need == null
+      ? `This record is at or below the &minus;110 breakeven.`
+      : `The floor is still below breakeven. At this rate about ${need}
+         more graded picks would put it clear of &minus;110.`);
   el.innerHTML = `
     <h2 class="arch" style="font-weight: 800; font-size: 22px;
-        letter-spacing: -0.6px; margin: 30px 0 4px">NBA by category</h2>
-    <div class="mono" style="font-size: 11px; color: var(--dim);
-         margin-bottom: 10px; line-height: 1.7; max-width: 62ch">
-      Ranked on GAP, not on hit rate. Each market has its own null --
-      a projection of 20.0 only needs 19.5 to round up, and on threes
-      that free room is worth far more than on points -- so the rates
-      are not comparable to each other, only to what the model
-      claimed.</div>
-    <div class="catrow cathead">
-      <div class="catname mono">MARKET</div>
-      <div class="catn mono">N</div>
-      <div class="catc mono">HIT</div>
-      <div class="catc mono">CLAIMED</div>
-      <div class="catc mono">GAP</div>
+        letter-spacing: -0.6px; margin: 30px 0 4px">NBA &middot; Points</h2>
+    <div style="display: flex; align-items: baseline; gap: 14px;
+         flex-wrap: wrap; margin: 14px 0 2px">
+      <div class="arch" style="font-weight: 800; font-size: 60px;
+           line-height: 1; letter-spacing: -2px">${pcx(obs)}</div>
+      <div class="mono" style="font-size: 12px; color: var(--mid)">
+        ${won}&ndash;${lost} &middot; ${n} graded</div>
     </div>
-    ${rows.map(line).join('')}
-    ${!overall ? '' : `<div class="catrow" style="border-top-width: 2px">
-      <div class="catname" style="color: var(--mid)">ALL</div>
-      <div class="catn mono" style="color: var(--mid)">${overall.n}</div>
-      <div class="catc mono" style="color: var(--mid)">${pc(overall.obs)}</div>
-      <div class="catc mono" style="color: var(--dim)">${pc(overall.exp)}</div>
-      <div class="catc mono" style="color: var(--mid)">${sgn(overall.gap)}</div>
-    </div>`}
     <div class="mono" style="font-size: 11px; color: var(--dim);
-         margin-top: 10px; line-height: 1.7; max-width: 62ch">
-      GAP is hit minus claimed, in points. A category marked ! is
-      more than 2 SD from what it claimed, which is the point at
-      which it is out of line rather than bouncing.${
-        skipped ? ` ${skipped} graded pick(s) carry no probability and
-        are left out of both columns.` : ''}</div>`;
+         margin: 12px 0 16px; line-height: 1.7; max-width: 62ch">
+      ${claimLine}</div>
+    <div style="display: flex; gap: 28px; flex-wrap: wrap;
+         padding: 14px 0; border-top: 1px solid var(--line, #23262d);
+         border-bottom: 1px solid var(--line, #23262d)">
+      ${exp == null ? '' : stat(pcx(exp), 'MODEL CLAIMED')}
+      ${exp == null ? '' : stat(
+        (obs - exp >= 0 ? '+' : '') + ((obs - exp) * 100).toFixed(1),
+        'GAP', obs - exp >= 0 ? 'var(--win)' : 'var(--loss)')}
+      ${stat(pcx(lo), 'FLOOR')}
+      ${stat(pcx(BE), 'BREAKEVEN')}
+    </div>
+    <div class="mono" style="font-size: 11px; color: var(--dim);
+         margin-top: 12px; line-height: 1.7; max-width: 62ch">
+      ${footLine} Assists, rebounds and threes are retired &mdash;
+      points is the whole book now.</div>`;
 }
 
 function dayText(d) {

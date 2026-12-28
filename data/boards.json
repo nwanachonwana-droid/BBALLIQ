@@ -1,7 +1,7 @@
 {
  "day": "20261228",
  "build": "2026-12-15c",
- "generated": "2026-12-28T09:32:31-05:00",
+ "generated": "2026-12-28T09:37:42-05:00",
  "reliability": {
   "misses": 0.531,
   "share": 0.595,
@@ -161,20 +161,20 @@
    "sd_n": 31,
    "g": 31,
    "corroborated": false,
-   "line": 30.0,
+   "line": 30.5,
    "call": {
     "side": "under",
-    "p": 0.6641,
-    "p_over": 0.3359,
+    "p": 0.6827,
+    "p_over": 0.3173,
     "dist": "normal",
     "tier": "star",
     "need": 0.526,
     "buffer": 0.03,
     "clears": true,
-    "margin": 0.1381
+    "margin": 0.1567
    },
-   "p": 0.6641,
-   "edge": 0.1381,
+   "p": 0.6827,
+   "edge": 0.1567,
    "claim": [
     "GS",
     "short"
@@ -207,20 +207,20 @@
    "sd_n": 28,
    "g": 28,
    "corroborated": false,
-   "line": 19.5,
+   "line": 20.5,
    "call": {
     "side": "under",
-    "p": 0.6178,
-    "p_over": 0.3822,
+    "p": 0.6644,
+    "p_over": 0.3356,
     "dist": "normal",
     "tier": "star",
     "need": 0.526,
     "buffer": 0.03,
     "clears": true,
-    "margin": 0.0918
+    "margin": 0.1384
    },
-   "p": 0.6178,
-   "edge": 0.0918,
+   "p": 0.6644,
+   "edge": 0.1384,
    "claim": [
     "NO",
     "three"

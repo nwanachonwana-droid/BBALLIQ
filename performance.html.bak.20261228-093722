@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- SITE BUILD v50 -- bump this and the install.sh site check together -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharpz Basketball — performance</title>
+<meta name="description" content="Every pick, and what happened.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --bg: #0A0D12; --panel: #0E1219; --line: #1C232E;
+    --ink: #ECEFF4; --mid: #8B98A9; --dim: #6B7A8D; --hot: #FF6B2C;
+    --win: #35C08A; --loss: #D2544B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: 'IBM Plex Sans', system-ui, sans-serif;
+         overflow-x: hidden; }
+  a { color: var(--hot); }
+  a:hover { color: #FF8A52; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+  @media (min-width: 720px) { .wrap { padding: 0 32px; } }
+  .mono { font-family: 'IBM Plex Mono', monospace; }
+  .arch { font-family: 'Archivo', sans-serif; }
+
+  .daybar { font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+            letter-spacing: 2px; color: var(--dim);
+            padding: 26px 0 10px; }
+  .row { display: flex; gap: 12px; align-items: center;
+         padding: 14px 0; border-top: 1px solid var(--line); }
+  .rk  { font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+         color: var(--hot); min-width: 48px; flex: 0 0 auto;
+         letter-spacing: 1px; }
+  .nmw { flex: 1 1 auto; min-width: 0; }
+  .nm  { font-size: 17px; font-weight: 600; }
+  .mk  { font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+         letter-spacing: 1.3px; color: var(--dim); margin-top: 3px; }
+  .cell { font-family: 'IBM Plex Mono', monospace; text-align: right;
+          flex: 0 0 auto; min-width: 56px; }
+  .lab { font-size: 9px; letter-spacing: 1.2px; color: var(--dim); }
+  .val { font-size: 18px; margin-top: 2px; }
+  .mark { flex: 0 0 auto; min-width: 26px; text-align: right;
+          font-size: 17px; }
+  /* FOUR COLUMNS DO NOT FIT A PHONE. At 390px the row ran to 550
+     and the page scrolled sideways. The final score is the widest
+     and the least urgent of the four, so below 620px it drops out
+     of the row and reappears under the matchup, where it wraps. */
+  /* FIVE NARROW COLUMNS, SO THEY ARE GRID-LAID RATHER THAN FLEXED.
+     The log rows above flex because their middle column is elastic;
+     these are all fixed-width numbers and a grid keeps them in line
+     down the page without each row measuring itself. */
+  .catrow { display: grid; align-items: baseline;
+            grid-template-columns: 1fr 42px 62px 72px 62px;
+            gap: 8px; padding: 9px 0;
+            border-top: 1px solid var(--line); }
+  .cathead { border-top: none; font-size: 9px; letter-spacing: 1.2px;
+             color: var(--dim); padding-bottom: 4px; }
+  .cathead .catname { font-size: 9px; letter-spacing: 1.2px; }
+  .catname { font-size: 13px; font-weight: 600; letter-spacing: 0.4px; }
+  .catn, .catc { text-align: right; font-size: 13px; }
+  .cathead .catn, .cathead .catc { font-size: 9px; }
+  @media (max-width: 460px) {
+    .catrow { grid-template-columns: 1fr 30px 52px 58px 54px; gap: 5px; }
+    .catname { font-size: 12px; }
+    .catn, .catc { font-size: 12px; }
+  }
+
+  @media (max-width: 620px) {
+    .cfinal { display: none; }
+    .mfinal { display: block !important; }
+  }
+  @media (max-width: 520px) {
+    .rk { min-width: 34px; } .nm { font-size: 15px; }
+    .cell { min-width: 44px !important; } .val { font-size: 16px; }
+    .row { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div style="border-bottom: 1px solid var(--line)">
+  <div class="wrap" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit">
+      <svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Sharpz Basketball">
+        <circle cx="16" cy="16" r="14" fill="#FF6B2C"></circle>
+        <path d="M16 2 L16 30 M2 16 L30 16" stroke="#0A0D12" stroke-width="1.7"></path>
+        <path d="M6.2 5.4 Q15 16 6.2 26.6" fill="none" stroke="#0A0D12" stroke-width="1.7"></path>
+        <path d="M25.8 5.4 Q17 16 25.8 26.6" fill="none" stroke="#0A0D12" stroke-width="1.7"></path>
+      </svg>
+      <div style="line-height: 1">
+        <div class="arch" style="font-weight: 800; font-size: 19px; letter-spacing: -0.4px">SHARPZ</div>
+        <div class="mono" style="font-size: 9px; letter-spacing: 3.4px; color: var(--hot); margin-top: 3px">BASKETBALL</div>
+      </div>
+    </a>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+      <a href="index.html" style="color: var(--mid); text-decoration: none; font-size: 15px">Tonight</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" style="padding-top: 54px; padding-bottom: 80px">
+  <h1 class="arch" style="font-weight: 800; font-size: 46px; line-height: 1.02; letter-spacing: -1.6px; margin: 0 0 22px">
+    Performance
+  </h1>
+
+  <div id="collegeHead"></div>
+  <div id="collegeNote" class="mono" style="font-size: 12px;
+       line-height: 1.75; color: var(--dim); margin: 12px 0 2px;
+       max-width: 62ch"></div>
+  <div id="collegeSplits"></div>
+  <div id="collegeLog" style="margin-bottom: 46px"></div>
+
+  <div id="head"></div>
+  <div id="cats"></div>
+  <div id="log"></div>
+  <div id="foot" class="mono" style="margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.8; color: var(--dim); letter-spacing: 0.3px"></div>
+</div>
+
+<script>
+const UNIT = { pts: 'POINTS', threes: 'THREES', reb: 'REBOUNDS', ast: 'ASSISTS' };
+const CATS = ['pts', 'threes', 'reb', 'ast'];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g,
+  c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Graded rows carry the box score's own spelling, so most names
+// arrive correct and are passed through untouched. This only has to
+// handle an UNGRADED row, which still holds the board log's
+// lowercase name -- where capitalising every word would print
+// "Pj Washington" and "Jaden Mcdaniels".
+const INITIALS = new Set(['pj','cj','tj','aj','jt','rj','kj','bj','dj','jj']);
+const SUFFIX = { jr: 'Jr.', sr: 'Sr.', ii: 'II', iii: 'III', iv: 'IV' };
+const cap = w => w ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+function title(s) {
+  s = String(s || '');
+  if (/[A-Z]/.test(s)) return s;
+  return s.split(/\s+/).map(w => {
+    const k = w.toLowerCase(), bare = k.replace(/\./g, '');
+    if (SUFFIX[bare]) return SUFFIX[bare];
+    if (INITIALS.has(bare)) return bare.toUpperCase();
+    if (/^mc[a-z]{2,}$/.test(k)) return 'Mc' + cap(k.slice(2));
+    if (/^[od]'[a-z]+$/.test(k)) return cap(k.slice(0, 1)) + "'" + cap(k.slice(2));
+    return k.split('-').map(cap).join('-');
+  }).join(' ');
+}
+
+// --- CATEGORY RANKING ------------------------------------------------
+//
+// RANKED ON THE GAP, NOT THE HIT RATE, because the two do not agree
+// and only one of them is a statement about the model.
+//
+// "He reached the rounded projection" is not a coin, and the null is
+// NOT the same in every market: an integer target gives the actual
+// free room to round up, and on threes -- mean near 2.5, fat atoms --
+// that room is worth far more than on points. Measured over November,
+// points expects .532 and threes expects .567.
+//
+// So raw rate said threes beat points by 11.3 points, of which 3.5
+// was only the two markets being different. A third of the headline
+// gap was an artefact of what was being asked, not of how well it was
+// answered. Each row now carries `p`, the model's own probability for
+// that pick, and the comparison is observed against that.
+//
+// The flag is the same test the terminal runs: the hit count is
+// Poisson-binomial, whose variance is sum p(1-p) EXACTLY, so no error
+// term is estimated. Past 2 SD a category is out of line; inside it,
+// four categories bouncing is what four categories do.
+function categories(picks) {
+  const by = {}, skipped = [];
+  for (const r of picks) {
+    if (r.beat === null || r.beat === undefined) continue;
+    // A row with no probability has no null to be compared against.
+    // Counting it in the hit rate but not the expectation is how the
+    // two columns end up measured over different picks.
+    if (r.p == null) { skipped.push(r); continue; }
+    const b = by[r.market] || (by[r.market] = { n: 0, w: 0, exp: 0, v: 0 });
+    const p = Number(r.p);
+    b.n++; b.w += r.beat ? 1 : 0; b.exp += p; b.v += p * (1 - p);
+  }
+  const rows = CATS.filter(m => by[m]).map(m => {
+    const b = by[m];
+    return { market: m, n: b.n, obs: b.w / b.n, exp: b.exp / b.n,
+             gap: b.w / b.n - b.exp / b.n,
+             z: b.v > 0 ? (b.w - b.exp) / Math.sqrt(b.v) : null };
+  });
+  rows.sort((a, b) => b.gap - a.gap);
+  const tot = rows.reduce((a, r) => ({ n: a.n + r.n,
+    w: a.w + r.obs * r.n, e: a.e + r.exp * r.n }), { n: 0, w: 0, e: 0 });
+  const overall = tot.n ? { n: tot.n, obs: tot.w / tot.n,
+    exp: tot.e / tot.n, gap: (tot.w - tot.e) / tot.n } : null;
+  return { rows, overall, skipped: skipped.length };
+}
+
+function renderCats(picks) {
+  const el = document.getElementById('cats');
+  if (!el) return;
+  const { rows, overall, skipped } = categories(picks);
+  if (!rows.length) { el.innerHTML = ''; return; }
+  const pc = v => (v * 100).toFixed(1) + '%';
+  const sgn = v => (v > 0 ? '+' : '') + (v * 100).toFixed(1);
+  const line = r => {
+    const flag = r.z !== null && Math.abs(r.z) > 2;
+    const col = r.gap > 0 ? 'var(--win)' : 'var(--loss)';
+    return `<div class="catrow">
+      <div class="catname">${esc(UNIT[r.market] || r.market)}</div>
+      <div class="catn mono">${r.n}</div>
+      <div class="catc mono">${pc(r.obs)}</div>
+      <div class="catc mono" style="color: var(--dim)">${pc(r.exp)}</div>
+      <div class="catc mono" style="color: ${col}">${sgn(r.gap)}${
+        flag ? ' !' : ''}</div>
+    </div>`;
+  };
+  el.innerHTML = `
+    <h2 class="arch" style="font-weight: 800; font-size: 22px;
+        letter-spacing: -0.6px; margin: 30px 0 4px">NBA by category</h2>
+    <div class="mono" style="font-size: 11px; color: var(--dim);
+         margin-bottom: 10px; line-height: 1.7; max-width: 62ch">
+      Ranked on GAP, not on hit rate. Each market has its own null --
+      a projection of 20.0 only needs 19.5 to round up, and on threes
+      that free room is worth far more than on points -- so the rates
+      are not comparable to each other, only to what the model
+      claimed.</div>
+    <div class="catrow cathead">
+      <div class="catname mono">MARKET</div>
+      <div class="catn mono">N</div>
+      <div class="catc mono">HIT</div>
+      <div class="catc mono">CLAIMED</div>
+      <div class="catc mono">GAP</div>
+    </div>
+    ${rows.map(line).join('')}
+    ${!overall ? '' : `<div class="catrow" style="border-top-width: 2px">
+      <div class="catname" style="color: var(--mid)">ALL</div>
+      <div class="catn mono" style="color: var(--mid)">${overall.n}</div>
+      <div class="catc mono" style="color: var(--mid)">${pc(overall.obs)}</div>
+      <div class="catc mono" style="color: var(--dim)">${pc(overall.exp)}</div>
+      <div class="catc mono" style="color: var(--mid)">${sgn(overall.gap)}</div>
+    </div>`}
+    <div class="mono" style="font-size: 11px; color: var(--dim);
+         margin-top: 10px; line-height: 1.7; max-width: 62ch">
+      GAP is hit minus claimed, in points. A category marked ! is
+      more than 2 SD from what it claimed, which is the point at
+      which it is out of line rather than bouncing.${
+        skipped ? ` ${skipped} graded pick(s) carry no probability and
+        are left out of both columns.` : ''}</div>`;
+}
+
+function dayText(d) {
+  if (!/^\d{8}$/.test(d || '')) return '';
+  const dt = new Date(+d.slice(0,4), +d.slice(4,6) - 1, +d.slice(6,8));
+  return dt.toLocaleDateString('en-US',
+    { weekday: 'long', month: 'long', day: 'numeric' });
+}
+
+function render(d) {
+  const picks = (d && d.picks) || [];
+  const head = document.getElementById('head');
+  const log = document.getElementById('log');
+  const ft = document.getElementById('foot');
+
+  if (!picks.length) {
+    head.innerHTML = `<div style="font-size: 17px; color: var(--mid)">
+      Nothing recorded yet.</div>`;
+    return;
+  }
+
+  const beat = d.beat || 0, graded = d.graded || 0;
+  const pct = graded ? Math.round(100 * beat / graded) : null;
+  head.innerHTML = `
+    <div style="display: flex; flex-wrap: wrap; gap: 34px; align-items: baseline;
+                padding-bottom: 8px">
+      <div>
+        <div class="mono lab">HIT THE NUMBER</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+             letter-spacing: -1.2px; margin-top: 4px">${beat}<span
+             style="color: var(--dim)">/${graded}</span></div>
+      </div>
+      ${pct === null ? '' : `<div>
+        <div class="mono lab">RATE</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+             letter-spacing: -1.2px; margin-top: 4px">${pct}%</div>
+      </div>`}
+    </div>`;
+
+  // Group by day, newest first. goto_history already returns them in
+  // that order with rank 1 first inside each day, so a running key is
+  // enough -- no re-sorting here, which would be a second ordering to
+  // keep in step with the first.
+  let out = '', seen = null;
+  for (const r of picks) {
+    if (r.day !== seen) {
+      seen = r.day;
+      out += `<div class="daybar">${esc(dayText(r.day).toUpperCase())}</div>`;
+    }
+    const act = r.actual == null ? null : Number(r.actual);
+    const mark = r.beat === null || r.beat === undefined ? ''
+      : (r.beat ? '<span style="color: var(--win)">&#10003;</span>'
+                : '<span style="color: var(--loss)">&#10007;</span>');
+    out += `
+      <div class="row">
+        <div class="rk">${'★'.repeat(6 - (r.rank || 5))}</div>
+        <div class="nmw">
+          <div class="nm">${esc(title(r.player))}</div>
+          <div class="mk">${esc(UNIT[r.market] || r.market)} &middot;
+            ${esc(r.team)} vs ${esc(r.opp)}</div>
+        </div>
+        <div class="cell">
+          <div class="lab">CALLED</div>
+          <div class="val" style="color: var(--mid)">${
+            r.target == null
+              ? (r.base == null ? '&mdash;' : Number(r.base).toFixed(1))
+              : r.target}</div>
+          <!-- The whole number he was graded against, with the raw
+               projection beneath it. Showing 4.3 next to a got-4 tick
+               reads like a mistake; showing only 4 hides what the
+               model actually said. Both, small. -->
+          ${r.target == null || r.base == null ? '' : `<div class="lab"
+            style="margin-top: 2px; letter-spacing: 0.6px">${
+              Number(r.base).toFixed(1)}</div>`}
+        </div>
+        <div class="cell">
+          <div class="lab">GOT</div>
+          <div class="val">${act === null ? '&mdash;' : act}</div>
+        </div>
+        <div class="mark">${mark}</div>
+      </div>`;
+  }
+  log.innerHTML = out;
+  renderCats(picks);
+
+  const ungraded = picks.filter(r => r.beat === null
+                                  || r.beat === undefined).length;
+  const _ignored = 'Two records. WON is the moneyline — did the team we picked '
+    + 'win. MARGIN is whether they reached or beat the number we '
+    + 'published, rounded to a whole. A team can win the game and '
+    + 'miss the number, which is why both are shown.';
+  ft.textContent = 'A tick means he reached the number we called, '
+    + 'rounded to a whole — production comes in whole numbers and a '
+    + 'projection does not, so 4.3 is graded as 4. No line was '
+    + 'consulted, so this is production, not a betting record.'
+    + (ungraded ? ` ${ungraded} not yet graded.` : '');
+}
+
+// A MISSING FILE AND AN EMPTY ONE ARE NOT THE SAME PROBLEM, and this
+// page rendered both as "Nothing recorded yet" -- which cost an
+// afternoon of looking for a grading bug when 15 picks were sitting
+// correctly in the board log the whole time. Say which.
+
+// --- COLLEGE RECORD --------------------------------------------------
+// Binary winner calls, so this IS a win/loss record -- unlike the NBA
+// production record above it, which consults no line and therefore
+// cannot be one. Brier is carried because the paper graded itself on
+// Brier, and a winner call with a stated confidence deserves a proper
+// scoring rule rather than a bare hit count.
+// --- COLLEGE SPLITS --------------------------------------------------
+//
+// RANKED ON GAP, NOT WIN RATE, and the reason bites harder here than
+// it does on the NBA table. A conference whose November schedule is
+// full of buy games will show a high win rate that says nothing about
+// the model -- rank conferences by raw rate and you mostly rank them
+// by how soft their non-conference slates were. A league the model
+// wins 88% of while claiming 91% is doing WORSE than one it wins 62%
+// of while claiming 64%, and only the gap says so.
+//
+// MIN_N exists because the gap is noisy on small groups: a 4-game
+// conference will top the ranking on nothing. Those are listed, with
+// their n, below the ranked set rather than mixed into it.
+// RANKING WHAT CAN ACTUALLY BE RANKED.
+//
+// Every group carries `mde`: the smallest gap it could show and
+// still be told apart from its own claim, at 80% power. Without it
+// a +9.0 on twenty games is printed identically to a +9.0 on four
+// hundred, and the table becomes an ordering of sample sizes
+// wearing the clothes of an ordering of skill.
+//
+// So the rows split in two. Groups whose gap clears their own floor
+// are ranked. Groups whose gap does not are listed below with the
+// number they would have needed, because "we cannot tell yet" is a
+// different statement from "this is average" and the old table said
+// the second when it meant the first.
+const SPLIT_TABS = [
+  { key: 'margin',     label: 'FAVOURITE SIZE' },
+  { key: 'effmargin',  label: 'RATING EDGE' },
+  { key: 'confidence', label: 'CONFIDENCE' },
+  { key: 'week',       label: 'BY WEEK' },
+  { key: 'homeedge',   label: 'HOME EDGE' },
+  { key: 'venue',      label: 'VENUE' },
+  { key: 'tier',       label: 'CONF TIER' },
+  { key: 'league',     label: 'CONFERENCE' },
+];
+// Below this a league is one line in a summary rather than a row of
+// its own. Thirty-three rows where every floor is unreachable is not
+// a table, it is a list of sample sizes.
+const TINY_N = 10;
+// KenPom's conference codes, spelled out. The table is unreadable
+// without them -- BSth and BSky and SB are three different leagues
+// and nothing on the row says so.
+const CONF_NAME = {
+  ACC: 'Atlantic Coast', B10: 'Big Ten', B12: 'Big 12',
+  SEC: 'Southeastern', BE: 'Big East', P12: 'Pac-12',
+  A10: 'Atlantic 10', Amer: 'American Athletic',
+  MWC: 'Mountain West', WCC: 'West Coast',
+  MVC: 'Missouri Valley', CUSA: 'Conference USA',
+  MAC: 'Mid-American', SB: 'Sun Belt', SC: 'Southern (SoCon)',
+  CAA: 'Coastal Athletic', Horz: 'Horizon', Ivy: 'Ivy League',
+  MAAC: 'Metro Atlantic', MC: 'Metro Atlantic',
+  Pat: 'Patriot League', PL: 'Patriot League',
+  AE: 'America East', ASun: 'ASUN', BSky: 'Big Sky',
+  BSth: 'Big South', BW: 'Big West', MEAC: 'Mid-Eastern Athletic',
+  NEC: 'Northeast', OVC: 'Ohio Valley', Slnd: 'Southland',
+  Sum: 'Summit League', SWAC: 'Southwestern Athletic',
+  UAC: 'United Athletic', WAC: 'Western Athletic',
+  Ind: 'Independent',
+};
+function confLabel(k) {
+  if (k === '?') return 'unrated';
+  const full = CONF_NAME[k];
+  return full ? `${k} <span style="font-weight: 400; color: var(--dim);
+    font-size: 11px">${full}</span>` : k;
+}
+const CUT_NOTE = {
+  margin: 'The number we published, home floor included.',
+  effmargin: 'The same cut with the home floor removed, so a home 7 '
+    + 'built from 3.5 of rating is not pooled with a neutral 7 built '
+    + 'from 7.',
+  confidence: 'The band each pick was published in.',
+  week: 'Weeks from the season opener, so the buckets track how far '
+    + 'the ratings have matured rather than which Monday it was.',
+  homeedge: 'Where the rating edge sits, not who we picked. A point '
+    + 'of rating edge is worth 1.28 to a home favourite and only 0.62 '
+    + 'to a home underdog (differ at p = 0.004) -- while at a neutral '
+    + 'site the same split is 0.90 against 0.74 and does not differ. '
+    + 'The home edge is right in level and wrong in shape.',
+  venue: 'Thin and seasonal right now: a third of November is '
+    + 'tournament basketball, and that share goes to almost nothing '
+    + 'in conference play.',
+  league: 'Almost nothing here clears its own floor. A twenty-game '
+    + 'conference needs a 26 point gap before it can be told apart '
+    + 'from its claim, and the smallest need more than the 100 a gap '
+    + 'can even reach. Use CONF TIER instead.',
+  tier: 'The same leagues in three groups of roughly two hundred '
+    + 'picks, cut on league rating -- never on results. Individually '
+    + 'no conference can be called; pooled this way they can.',
+};
+// Some cut notes are advice about the WON tab and are wrong on the
+// MARGIN tab -- conference cannot clear a win-rate floor but can
+// clear a bias floor, so telling the reader to go elsewhere is the
+// opposite of what the numbers say there.
+const CUT_NOTE_MARGIN = {
+  league: 'Conferences CAN clear here even though they cannot on the '
+    + 'WON tab: a bias floor at twenty games is about 8 points, a '
+    + 'win-rate floor is 26. This is the one cut where the margin '
+    + 'view sees something the win view structurally cannot.',
+  venue: 'Still seasonal -- a third of November is tournament '
+    + 'basketball -- but bias needs far less data than a win rate, so '
+    + 'these three are readable where their win rates are not.',
+};
+let SPLITS = null, SPLIT = 'margin', METRIC = 'won';
+
+function hasMargin() {
+  return SPLIT_TABS.some(t => (SPLITS[t.key] || [])
+    .some(r => r.bias !== null && r.bias !== undefined));
+}
+
+// EACH METRIC HAS ITS OWN FLOOR, and they are nothing alike.
+//
+// A win-rate gap needs 2.80*sqrt(p(1-p)/n): 26 points at n=20, so a
+// small conference can never clear it. A margin bias needs
+// 2.80*sd/sqrt(n) with sd about 12.8: 8 points at the same n. Bias
+// is a continuous measurement and win/loss throws almost all of
+// that information away.
+//
+// The margin table was filtering on the WIN-RATE floor, so when
+// nothing cleared that -- which is most cuts -- it emptied out and
+// said "no group has separated itself", about a test it had not
+// run. Every margin result was hidden behind a criterion from the
+// other tab.
+function biasMde(r) {
+  const n = r.e_n || r.n;
+  if (!n || r.bias_sd === null || r.bias_sd === undefined) return null;
+  return 2.80 * r.bias_sd / Math.sqrt(n);
+}
+function callable(r) {
+  if (METRIC === 'margin') {
+    if (r.bias === null || r.bias === undefined) return false;
+    const m = biasMde(r);
+    if (m === null) return (r.e_n || r.n) >= 40;
+    return Math.abs(r.bias) >= m;
+  }
+  if (r.mde === null || r.mde === undefined) return r.n >= 40;
+  return Math.abs(r.gap * 100) >= r.mde;
+}
+
+function renderSplits() {
+  const el = document.getElementById('collegeSplits');
+  if (!el || !SPLITS) return;
+  const marginOK = hasMargin();
+  if (METRIC === 'margin' && !marginOK) METRIC = 'won';
+  const all = (SPLITS[SPLIT] || []).slice();
+  const big = all.filter(callable);
+  const rest = all.filter(r => !callable(r));
+  const tiny = rest.filter(r => r.n < TINY_N);
+  const small = rest.filter(r => r.n >= TINY_N);
+  if (METRIC === 'margin') {
+    // BOTH lists. The thin table is where most margin groups land
+    // at this sample, so leaving it unsorted buries the ranking the
+    // tab exists to show.
+    const byBias = (a, b) =>
+      (b.bias === null || b.bias === undefined ? -1e9 : b.bias)
+      - (a.bias === null || a.bias === undefined ? -1e9 : a.bias);
+    big.sort(byBias);
+    small.sort(byBias);
+  } else {
+    big.sort((a, b) => b.gap - a.gap);
+  }
+  const pc = v => (v * 100).toFixed(1) + '%';
+  const sgn = v => (v > 0 ? '+' : '') + (v * 100).toFixed(1);
+  const pts = v => (v === null || v === undefined) ? '--'
+    : (v > 0 ? '+' : '') + v.toFixed(1);
+  const tabs = SPLIT_TABS.map(t => {
+    const on = t.key === SPLIT;
+    const n = (SPLITS[t.key] || []).length;
+    return `<button data-split="${t.key}" ${n ? '' : 'disabled'}
+      style="font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+      letter-spacing: 1.2px; padding: 7px 11px; border-radius: 999px;
+      cursor: ${n ? 'pointer' : 'default'};
+      border: 1px solid ${on ? 'var(--hot)' : 'var(--line)'};
+      background: ${on ? 'var(--hot)' : 'transparent'};
+      color: ${on ? '#0A0D12' : (n ? 'var(--mid)' : 'var(--dim)')};
+      opacity: ${n ? 1 : .45}">${t.label}</button>`;
+  }).join('');
+  const metricTabs = [
+    { key: 'won', label: 'WON', on: true },
+    { key: 'margin', label: 'MARGIN', on: marginOK },
+  ].map(m => `<button data-metric="${m.key}" ${m.on ? '' : 'disabled'}
+      style="font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+      letter-spacing: 1.2px; padding: 7px 11px; border-radius: 999px;
+      cursor: ${m.on ? 'pointer' : 'default'};
+      border: 1px solid ${m.key === METRIC ? 'var(--ink)' : 'var(--line)'};
+      background: ${m.key === METRIC ? 'var(--ink)' : 'transparent'};
+      color: ${m.key === METRIC ? '#0A0D12'
+        : (m.on ? 'var(--mid)' : 'var(--dim)')};
+      opacity: ${m.on ? 1 : .45}">${m.label}</button>`).join('');
+  const label = r => (SPLIT === 'league'
+    ? confLabel(r.key) : esc(r.key === '?' ? 'unrated' : r.key));
+  const line = r => {
+    const nm = `<div class="catname">${label(r)}</div>`;
+    if (METRIC === 'margin') {
+      const z = r.bias_z, flag = z !== null && z !== undefined
+        && Math.abs(z) > 2;
+      const col = (r.bias === null || r.bias === undefined) ? 'var(--dim)'
+        : (r.bias > 0 ? 'var(--win)' : 'var(--loss)');
+      return `<div class="catrow">${nm}
+        <div class="catn mono">${r.e_n || 0}</div>
+        <div class="catc mono" style="color: var(--dim)">${
+          (r.m_rate === null || r.m_rate === undefined)
+            ? '--' : pc(r.m_rate)}</div>
+        <div class="catc mono">${
+          (r.mae === null || r.mae === undefined)
+            ? '--' : r.mae.toFixed(1)}</div>
+        <div class="catc mono" style="color: ${col}">${pts(r.bias)}${
+          flag ? ' !' : ''}</div></div>`;
+    }
+    const col = r.gap > 0 ? 'var(--win)' : 'var(--loss)';
+    return `<div class="catrow">${nm}
+      <div class="catn mono">${r.n}</div>
+      <div class="catc mono">${pc(r.rate)}</div>
+      <div class="catc mono" style="color: var(--dim)">${pc(r.claimed)}</div>
+      <div class="catc mono" style="color: ${col}">${sgn(r.gap)}</div></div>`;
+  };
+  // The gap keeps its colour here, muted, because the question
+  // "which way is this leaning" is worth answering even where the
+  // answer cannot be called. Full strength is reserved for the rows
+  // that cleared their floor, so the two tables cannot be confused.
+  const thin = r => {
+    if (METRIC === 'margin') {
+      const m = biasMde(r);
+      return `<div class="catrow">
+        <div class="catname" style="font-weight: 500; color: var(--mid)">${
+          label(r)}</div>
+        <div class="catn mono" style="color: var(--dim)">${
+          r.e_n || r.n}</div>
+        <div class="catc mono" style="color: var(--dim)">${
+          (r.m_rate === null || r.m_rate === undefined)
+            ? '--' : pc(r.m_rate)}</div>
+        <div class="catc mono" style="opacity: .55; color: ${
+          (r.bias || 0) > 0 ? 'var(--win)' : 'var(--loss)'}">${
+          pts(r.bias)}</div>
+        <div class="catc mono" style="color: var(--dim)">${
+          m === null ? '--' : m.toFixed(1)}</div></div>`;
+    }
+    return `<div class="catrow">
+      <div class="catname" style="font-weight: 500; color: var(--mid)">${
+        label(r)}</div>
+      <div class="catn mono" style="color: var(--dim)">${r.n}</div>
+      <div class="catc mono" style="color: var(--dim)">${pc(r.rate)}</div>
+      <div class="catc mono" style="opacity: .55; color: ${
+        r.gap > 0 ? 'var(--win)' : 'var(--loss)'}">${sgn(r.gap)}</div>
+      <div class="catc mono" style="color: var(--dim)">${
+        r.mde === null || r.mde === undefined ? '--'
+          : r.mde.toFixed(1)}</div></div>`;
+  };
+  el.innerHTML = `
+    <h3 class="arch" style="font-weight: 800; font-size: 20px;
+        letter-spacing: -0.5px; margin: 30px 0 10px">Where it is sharpest</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 8px">
+      ${tabs}</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px">
+      ${metricTabs}</div>
+    <div class="mono" style="font-size: 11px; color: var(--dim);
+         margin-bottom: 10px; line-height: 1.7; max-width: 62ch">${
+      esc((METRIC === 'margin' && CUT_NOTE_MARGIN[SPLIT])
+          || CUT_NOTE[SPLIT] || '')}</div>
+    <div class="mono" style="font-size: 11px; color: var(--dim);
+         margin-bottom: 8px; line-height: 1.7; max-width: 62ch">${
+      METRIC === 'margin' ? `Ranked on BIAS -- the mean signed miss in
+      points, where + means the pick beat our published number by more
+      than we said. MADE sits near 50% everywhere by construction, so
+      it is the null, not a result.`
+      : `Ranked on GAP -- won minus claimed. Only groups whose gap
+      clears their own detection floor appear here; the rest are
+      below, with the gap each would have needed.`}</div>
+    ${METRIC !== 'margin' ? '' : `<div class="mono" style="font-size: 11px;
+      color: var(--dim); margin-bottom: 8px; line-height: 1.7;
+      max-width: 62ch">A margin bias is a continuous measurement, so
+      it needs far less data than a win rate: about 8 points at 20
+      games against the 26 points a win-rate gap would need, and 2.5
+      points at 200. That is why groups can clear here that cannot
+      clear on the WON tab.</div>`}
+    ${!big.length ? `<div class="mono" style="font-size: 12px;
+        color: var(--dim)">${METRIC === 'margin'
+          ? 'No group shows a margin bias bigger than its own detection floor yet. The groups below are ranked anyway, with the bias each would have needed.'
+          : 'No group has separated itself from its own claim yet at this sample.'}</div>` : `
+    <div class="catrow cathead">
+      <div class="catname mono">${esc(
+        (SPLIT_TABS.find(t => t.key === SPLIT) || {}).label || '')}</div>
+      <div class="catn mono">N</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'MADE' : 'WON'}</div>
+      <div class="catc mono">${
+        METRIC === 'margin' ? 'OFF BY' : 'CLAIMED'}</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'BIAS' : 'GAP'}</div>
+    </div>${big.map(line).join('')}`}
+    ${!small.length ? '' : `
+    <div class="mono" style="font-size: 10px; letter-spacing: 1.2px;
+      color: var(--dim); margin-top: 22px">TOO SMALL TO CALL</div>
+    <div class="catrow cathead" style="margin-top: 4px">
+      <div class="catname mono">GROUP</div>
+      <div class="catn mono">N</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'MADE' : 'WON'}</div>
+      <div class="catc mono">${METRIC === 'margin' ? 'BIAS' : 'GAP'}</div>
+      <div class="catc mono">NEEDED</div>
+    </div>${small.map(thin).join('')}
+    ${!tiny.length ? '' : `<div class="mono" style="font-size: 11px;
+      color: var(--dim); margin-top: 12px; line-height: 1.7;
+      max-width: 62ch">${tiny.length} not listed, with fewer than
+      ${TINY_N} picks each: ${tiny.slice().sort((a, b) => b.n - a.n)
+        .map(r => (CONF_NAME[r.key] || esc(r.key)) + ' ' + r.n)
+        .join(', ')}. At those sizes the gap needed runs from
+      ${Math.round(Math.min(...tiny.map(r => r.mde)))} points to over
+      100 -- and a gap cannot exceed 100 -- so no performance at all
+      could separate them from their claim.</div>`}
+    <div class="mono" style="font-size: 11px; color: var(--dim);
+      margin-top: 8px; line-height: 1.7; max-width: 62ch">${
+      METRIC === 'margin'
+        ? `NEEDED is the bias in points that group would have to show
+           before it could be told apart from zero. A bias below it is
+           not a weak result, it is no result -- the sample cannot
+           answer the question either way.`
+        : `NEEDED is the gap that group would have to show before it
+           could be told apart from its own claim. A gap below it is
+           not a weak result, it is no result -- the sample cannot
+           answer the question either way.`}</div>`}`;
+  el.querySelectorAll('button[data-split]').forEach(b => {
+    b.onclick = () => { if (!b.disabled) { SPLIT = b.dataset.split;
+      renderSplits(); } };
+  });
+  el.querySelectorAll('button[data-metric]').forEach(b => {
+    b.onclick = () => { if (!b.disabled) { METRIC = b.dataset.metric;
+      renderSplits(); } };
+  });
+}
+
+function collegeRecord(d) {
+  const head = document.getElementById('collegeHead');
+  const log = document.getElementById('collegeLog');
+  if (!head || !log || !d) return;
+  const g = d.graded || 0, w = d.wins || 0;
+  if (!g) { head.innerHTML = ''; log.innerHTML = ''; return; }
+  const pct = Math.round(100 * w / g);
+  head.innerHTML = `
+    <h2 class="arch" style="font-weight: 800; font-size: 30px;
+        letter-spacing: -0.9px; margin: 42px 0 14px">College</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 34px; align-items: baseline">
+      <div><div class="mono lab">WON</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+          letter-spacing: -1.2px; margin-top: 4px">${w}<span
+          style="color: var(--dim)">/${g}</span></div></div>
+      <div><div class="mono lab">RATE</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+          letter-spacing: -1.2px; margin-top: 4px">${pct}%</div></div>
+      ${!d.margin_graded ? '' : `<div style="padding-left: 24px;
+        border-left: 1px solid var(--line)">
+        <div class="mono lab">MADE THE MARGIN</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+          letter-spacing: -1.2px; margin-top: 4px">${d.margin_wins}<span
+          style="color: var(--dim)">/${d.margin_graded}</span>
+          <span style="font-size: 22px; color: var(--mid)">
+          ${Math.round(100 * d.margin_wins / d.margin_graded)}%</span>
+        </div></div>`}
+      ${d.brier == null ? '' : `<div><div class="mono lab">BRIER</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+          letter-spacing: -1.2px; margin-top: 4px">${
+            Number(d.brier).toFixed(3)}</div></div>`}
+      ${!d.margin ? '' : `<div><div class="mono lab">MARGIN OFF BY</div>
+        <div class="arch" style="font-weight: 800; font-size: 40px;
+          letter-spacing: -1.2px; margin-top: 4px">${
+            Number(d.margin.mae).toFixed(1)}<span style="font-size: 20px;
+            color: var(--dim)"> pts</span></div></div>`}
+    </div>
+    ${!d.margin ? '' : `<div class="mono" style="font-size: 12px;
+      color: var(--dim); margin-top: 10px; line-height: 1.7">
+      ${Math.round(d.margin.within5 * 100)}% within 5 points &middot;
+      ${Math.round(d.margin.within10 * 100)}% within 10 &middot;
+      bias ${d.margin.bias > 0 ? '+' : ''}${Number(d.margin.bias).toFixed(1)}
+      ${Math.abs(d.margin.bias) >= 2
+        ? '(a steady lean — home court or the ratings are off)'
+        : '(no systematic lean)'}</div>`}`;
+  const note = document.getElementById('collegeNote');
+  if (note) {
+    note.textContent = 'Two records. WON is the moneyline — did the '
+      + 'team we picked win. MADE THE MARGIN is whether they reached '
+      + 'or beat the number we published, rounded to a whole. A team '
+      + 'can win the game and miss the number, which is why both are '
+      + 'shown.';
+  }
+  if (d.splits) { SPLITS = d.splits; renderSplits(); }
+  const hist = (d.history || []).slice().reverse().slice(0, 40);
+  log.innerHTML = hist.map(r => `
+    <div class="row">
+      <div class="rk">${Math.round(r.conf * 100)}%</div>
+      <div class="nmw">
+        <div class="nm">${esc(r.pick_name)}</div>
+        <div class="mk">${esc(r.away_name)} ${r.neutral ? 'vs' : 'at'}
+          ${esc(r.home_name)}</div>
+        <div class="mk mfinal" style="display: none; color: var(--mid);
+          margin-top: 3px">${esc(r.actual || '')}</div>
+      </div>
+      <div class="cell" style="min-width: 92px">
+        <div class="lab">CALLED BY</div>
+        <div class="val">${r.margin == null ? '—'
+          : (Math.abs(r.margin) < 10 ? Math.abs(r.margin).toFixed(1)
+                                     : Math.round(Math.abs(r.margin)))}</div>
+        ${r.margin_target == null ? '' : `<div class="lab"
+          style="margin-top: 2px; letter-spacing: 0.6px">needs ${
+            r.margin_target}</div>`}
+      </div>
+      <div class="cell" style="min-width: 92px">
+        <div class="lab">WON BY</div>
+        <div class="val">${r.actual_margin == null ? '—'
+          : Math.abs(r.actual_margin)}</div>
+        ${r.margin_err == null ? '' : `<div class="lab"
+          style="margin-top: 2px; letter-spacing: 0.6px; color: ${
+            Math.abs(r.margin_err) <= 5 ? '#6E8B7A' : 'var(--dim)'}">${
+            r.margin_err > 0 ? '+' : ''}${Number(r.margin_err).toFixed(0)}
+          </div>`}
+      </div>
+      <div class="cell cfinal" style="min-width: 150px">
+        <div class="lab">FINAL</div>
+        <div class="val" style="font-size: 12px; color: var(--mid);
+          white-space: normal; text-align: right; line-height: 1.4">${
+          esc(r.actual || '—')}</div></div>
+      <div class="cell" style="min-width: 78px">
+        <div class="lab">WON &middot; MARGIN</div>
+        <div style="margin-top: 4px; font-size: 16px; white-space: nowrap">
+          ${r.result === 'win'
+            ? '<span style="color: var(--win)">&#10003;</span>'
+            : '<span style="color: var(--loss)">&#10007;</span>'}
+          <span style="opacity:.25; margin: 0 4px">|</span>
+          ${r.margin_result == null
+            ? '<span style="color: var(--dim)">&mdash;</span>'
+            : (r.margin_result === 'win'
+                ? '<span style="color: var(--win)">&#10003;</span>'
+                : '<span style="color: var(--loss)">&#10007;</span>')}
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+fetch('data/college.json', { cache: 'no-store' })
+  .then(r => r.ok ? r.json() : null)
+  .then(d => { if (d) collegeRecord(d); })
+  .catch(() => {});
+
+fetch('data/performance.json', { cache: 'no-store' })
+  .then(r => {
+    if (!r.ok) throw new Error('data/performance.json -> HTTP ' + r.status);
+    return r.json();
+  })
+  .then(render)
+  .catch(e => {
+    const head = document.getElementById('head');
+    if (head) head.innerHTML = `<div style="font-size: 16px;
+      line-height: 1.7; color: var(--mid)"><strong style="color:
+      var(--loss)">Could not load the record.</strong><br>
+      <span class="mono" style="font-size: 12px; color: var(--dim)">${
+        esc(e && e.message || 'unknown error')}</span></div>`;
+  });
+</script>
+</body>
+</html>
