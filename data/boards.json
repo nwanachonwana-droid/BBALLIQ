@@ -1,7 +1,7 @@
 {
  "day": "20261228",
  "build": "2026-12-15c",
- "generated": "2026-12-28T09:21:39-05:00",
+ "generated": "2026-12-28T09:29:45-05:00",
  "reliability": {
   "misses": 0.531,
   "share": 0.595,
@@ -135,52 +135,6 @@
  "points_threes": [],
  "picks": [
   {
-   "player": "immanuel quickley",
-   "team": "TOR",
-   "opp": "NO",
-   "market": "pts",
-   "side": "under",
-   "zs": 1.397,
-   "base": 17.6,
-   "mins": 31.3,
-   "why": "soft from three; NO drtg -2.5 vs last season",
-   "parts": {
-    "drift": -2.539999999999992,
-    "w_now": 0.167,
-    "via_w": 0.56,
-    "via_share": 0.526,
-    "three_att": 7.5,
-    "thin_zone": false
-   },
-   "via": "three",
-   "mpg_raw": 32.2,
-   "min_cut": 0.94,
-   "blowout_risk": 0.1463,
-   "tier": "star",
-   "sd": 8.01,
-   "sd_n": 28,
-   "g": 28,
-   "corroborated": false,
-   "line": 20.5,
-   "call": {
-    "side": "under",
-    "p": 0.6644,
-    "p_over": 0.3356,
-    "dist": "normal",
-    "tier": "star",
-    "need": 0.526,
-    "buffer": 0.03,
-    "clears": true,
-    "margin": 0.1384
-   },
-   "p": 0.6644,
-   "edge": 0.1384,
-   "claim": [
-    "NO",
-    "three"
-   ]
-  },
-  {
    "player": "devin booker",
    "team": "PHX",
    "opp": "GS",
@@ -207,23 +161,69 @@
    "sd_n": 31,
    "g": 31,
    "corroborated": false,
-   "line": 29.5,
+   "line": 30.0,
    "call": {
     "side": "under",
-    "p": 0.645,
-    "p_over": 0.355,
+    "p": 0.6641,
+    "p_over": 0.3359,
     "dist": "normal",
     "tier": "star",
     "need": 0.526,
     "buffer": 0.03,
     "clears": true,
-    "margin": 0.119
+    "margin": 0.1381
    },
-   "p": 0.645,
-   "edge": 0.119,
+   "p": 0.6641,
+   "edge": 0.1381,
    "claim": [
     "GS",
     "short"
+   ]
+  },
+  {
+   "player": "immanuel quickley",
+   "team": "TOR",
+   "opp": "NO",
+   "market": "pts",
+   "side": "under",
+   "zs": 1.397,
+   "base": 17.6,
+   "mins": 31.3,
+   "why": "soft from three; NO drtg -2.5 vs last season",
+   "parts": {
+    "drift": -2.539999999999992,
+    "w_now": 0.167,
+    "via_w": 0.56,
+    "via_share": 0.526,
+    "three_att": 7.5,
+    "thin_zone": false
+   },
+   "via": "three",
+   "mpg_raw": 32.2,
+   "min_cut": 0.94,
+   "blowout_risk": 0.1463,
+   "tier": "star",
+   "sd": 8.01,
+   "sd_n": 28,
+   "g": 28,
+   "corroborated": false,
+   "line": 19.5,
+   "call": {
+    "side": "under",
+    "p": 0.6178,
+    "p_over": 0.3822,
+    "dist": "normal",
+    "tier": "star",
+    "need": 0.526,
+    "buffer": 0.03,
+    "clears": true,
+    "margin": 0.0918
+   },
+   "p": 0.6178,
+   "edge": 0.0918,
+   "claim": [
+    "NO",
+    "three"
    ]
   },
   {
