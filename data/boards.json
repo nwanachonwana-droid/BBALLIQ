@@ -1,7 +1,7 @@
 {
  "day": "20261228",
  "build": "2026-12-15c",
- "generated": "2026-12-28T09:37:42-05:00",
+ "generated": "2026-12-28T10:23:47-05:00",
  "reliability": {
   "misses": 0.531,
   "share": 0.595,
@@ -135,52 +135,6 @@
  "points_threes": [],
  "picks": [
   {
-   "player": "devin booker",
-   "team": "PHX",
-   "opp": "GS",
-   "market": "pts",
-   "side": "under",
-   "zs": 0.424,
-   "base": 26.4,
-   "mins": 33.7,
-   "why": "soft from short; GS drtg +4.0 vs last season; that zone is 45% of his fit",
-   "parts": {
-    "drift": 3.990000000000009,
-    "w_now": 0.2,
-    "via_w": 0.447,
-    "via_share": 0.169,
-    "three_att": null,
-    "thin_zone": false
-   },
-   "via": "short",
-   "mpg_raw": 35.1,
-   "min_cut": 1.42,
-   "blowout_risk": 0.2213,
-   "tier": "star",
-   "sd": 9.68,
-   "sd_n": 31,
-   "g": 31,
-   "corroborated": false,
-   "line": 30.5,
-   "call": {
-    "side": "under",
-    "p": 0.6827,
-    "p_over": 0.3173,
-    "dist": "normal",
-    "tier": "star",
-    "need": 0.526,
-    "buffer": 0.03,
-    "clears": true,
-    "margin": 0.1567
-   },
-   "p": 0.6827,
-   "edge": 0.1567,
-   "claim": [
-    "GS",
-    "short"
-   ]
-  },
-  {
    "player": "immanuel quickley",
    "team": "TOR",
    "opp": "NO",
@@ -224,6 +178,52 @@
    "claim": [
     "NO",
     "three"
+   ]
+  },
+  {
+   "player": "devin booker",
+   "team": "PHX",
+   "opp": "GS",
+   "market": "pts",
+   "side": "under",
+   "zs": 0.424,
+   "base": 26.4,
+   "mins": 33.7,
+   "why": "soft from short; GS drtg +4.0 vs last season; that zone is 45% of his fit",
+   "parts": {
+    "drift": 3.990000000000009,
+    "w_now": 0.2,
+    "via_w": 0.447,
+    "via_share": 0.169,
+    "three_att": null,
+    "thin_zone": false
+   },
+   "via": "short",
+   "mpg_raw": 35.1,
+   "min_cut": 1.42,
+   "blowout_risk": 0.2213,
+   "tier": "star",
+   "sd": 9.68,
+   "sd_n": 31,
+   "g": 31,
+   "corroborated": false,
+   "line": 30.0,
+   "call": {
+    "side": "under",
+    "p": 0.6641,
+    "p_over": 0.3359,
+    "dist": "normal",
+    "tier": "star",
+    "need": 0.526,
+    "buffer": 0.03,
+    "clears": true,
+    "margin": 0.1381
+   },
+   "p": 0.6641,
+   "edge": 0.1381,
+   "claim": [
+    "GS",
+    "short"
    ]
   },
   {
