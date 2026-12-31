@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-30T09:38:12.739122-05:00",
- "day": "20261230",
+ "generated": "2026-12-31T11:36:02.974110-05:00",
+ "day": "20261231",
  "source": "Covers.com",
  "counts": {
   "writer_picks": 47,
   "projections": 76,
-  "kept": 24,
+  "kept": 25,
   "dropped": 6,
-  "shown": 18,
+  "shown": 15,
   "held_conflict": 0,
-  "held_unbacked": 6
+  "held_unbacked": 10
  },
  "rows": [
   {
@@ -38,75 +38,39 @@
   },
   {
    "status": "CORROBORATED",
-   "player": "Cade Cunningham",
-   "side": "under",
-   "line": 23.5,
-   "market": "Points Scored",
-   "projection": 21.4,
-   "ev_pct": 23.8,
-   "stars": 5,
-   "difference": -2.1,
-   "game": "BOS@DET"
-  },
-  {
-   "status": "CORROBORATED",
-   "player": "Isaiah Collier",
-   "side": "over",
-   "line": 6.5,
-   "market": "Points Scored",
-   "projection": 8.16,
-   "ev_pct": 22.84,
-   "stars": 4,
-   "difference": 1.7,
-   "game": "UTA@MEM"
-  },
-  {
-   "status": "CORROBORATED",
-   "player": "Ty Jerome",
-   "side": "under",
-   "line": 20.5,
-   "market": "Points Scored",
-   "projection": 17.09,
-   "ev_pct": 22.48,
-   "stars": 4,
-   "difference": -3.4,
-   "game": "UTA@MEM"
-  },
-  {
-   "status": "CORROBORATED",
-   "player": "Jerami Grant",
-   "side": "over",
-   "line": 1.5,
-   "market": "3-Pointers Made",
-   "projection": 1.96,
-   "ev_pct": 22.33,
-   "stars": 4,
-   "difference": 0.5,
-   "game": "UTA@MEM"
-  },
-  {
-   "status": "CORROBORATED",
-   "player": "Jalen Duren",
-   "side": "under",
-   "line": 17.5,
-   "market": "Points Scored",
-   "projection": 14.77,
-   "ev_pct": 22.32,
-   "stars": 4,
-   "difference": -2.7,
-   "game": "BOS@DET"
-  },
-  {
-   "status": "CORROBORATED",
-   "player": "Jakob Poeltl",
+   "player": "Malik Monk",
    "side": "over",
    "line": 9.5,
    "market": "Points Scored",
-   "projection": 11.7,
-   "ev_pct": 22.16,
-   "stars": 4,
-   "difference": 2.2,
-   "game": "CHI@TOR"
+   "projection": 11.98,
+   "ev_pct": 23.44,
+   "stars": 5,
+   "difference": 2.5,
+   "game": "SAC@LAC"
+  },
+  {
+   "status": "CORROBORATED",
+   "player": "Desmond Bane",
+   "side": "over",
+   "line": 3.5,
+   "market": "Total Assists",
+   "projection": 4.06,
+   "ev_pct": 23.4,
+   "stars": 5,
+   "difference": 0.6,
+   "game": "ATL@ORL"
+  },
+  {
+   "status": "CORROBORATED",
+   "player": "Mikel Brown Jr.",
+   "side": "over",
+   "line": 1.5,
+   "market": "Total Assists",
+   "projection": 4.26,
+   "ev_pct": 23.36,
+   "stars": 5,
+   "difference": 2.8,
+   "game": "CHA@BK"
   },
   {
    "status": "CORROBORATED",
@@ -122,27 +86,51 @@
   },
   {
    "status": "CORROBORATED",
-   "player": "Ace Bailey",
+   "player": "Isaiah Hartenstein",
    "side": "over",
-   "line": 11.5,
+   "line": 7.5,
    "market": "Points Scored",
-   "projection": 13.63,
-   "ev_pct": 20.76,
+   "projection": 9.34,
+   "ev_pct": 21.23,
    "stars": 4,
-   "difference": 2.1,
-   "game": "UTA@MEM"
+   "difference": 1.8,
+   "game": "OKC@SA"
   },
   {
    "status": "CORROBORATED",
-   "player": "Josh Giddey",
+   "player": "Shai Gilgeous-Alexander",
    "side": "under",
-   "line": 8.5,
-   "market": "Total Assists",
-   "projection": 7.44,
-   "ev_pct": 20.53,
+   "line": 29.5,
+   "market": "Points Scored",
+   "projection": 26.81,
+   "ev_pct": 21.12,
    "stars": 4,
-   "difference": -1.1,
-   "game": "CHI@TOR"
+   "difference": -2.7,
+   "game": "OKC@SA"
+  },
+  {
+   "status": "CORROBORATED",
+   "player": "Darius Acuff Jr.",
+   "side": "over",
+   "line": 2.5,
+   "market": "Total Rebounds",
+   "projection": 3.34,
+   "ev_pct": 21.06,
+   "stars": 4,
+   "difference": 0.8,
+   "game": "SAC@LAC"
+  },
+  {
+   "status": "CORROBORATED",
+   "player": "Keldon Johnson",
+   "side": "over",
+   "line": 8.5,
+   "market": "Points Scored",
+   "projection": 9.69,
+   "ev_pct": 20.95,
+   "stars": 4,
+   "difference": 1.2,
+   "game": "OKC@SA"
   },
   {
    "status": "CORROBORATED",
@@ -158,18 +146,6 @@
   },
   {
    "status": "CORROBORATED",
-   "player": "Keyonte George",
-   "side": "under",
-   "line": 20.5,
-   "market": "Points Scored",
-   "projection": 17.82,
-   "ev_pct": 20.25,
-   "stars": 4,
-   "difference": -2.7,
-   "game": "UTA@MEM"
-  },
-  {
-   "status": "CORROBORATED",
    "player": "Anfernee Simons",
    "side": "over",
    "line": 7.5,
@@ -182,96 +158,128 @@
   },
   {
    "status": "CORROBORATED",
-   "player": "John Collins",
+   "player": "Nikola Vucevic",
    "side": "over",
-   "line": 4.5,
+   "line": 5.5,
    "market": "Total Rebounds",
-   "projection": 6.16,
-   "ev_pct": 20.08,
+   "projection": 6.05,
+   "ev_pct": 18.61,
    "stars": 4,
-   "difference": 1.7,
-   "game": "BOS@DET"
+   "difference": 0.5,
+   "game": "ATL@ORL"
   },
   {
    "status": "CORROBORATED",
-   "player": "Jerami Grant",
-   "side": "over",
-   "line": 11.5,
-   "market": "Points Scored",
-   "projection": 13.81,
-   "ev_pct": 20.06,
-   "stars": 4,
-   "difference": 2.3,
-   "game": "UTA@MEM"
-  },
-  {
-   "status": "CORROBORATED",
-   "player": "Isaiah Collier",
-   "side": "over",
-   "line": 4.5,
+   "player": "De'Andre Hunter",
+   "side": "under",
+   "line": 2.5,
    "market": "Total Assists",
-   "projection": 5.19,
-   "ev_pct": 19.26,
+   "projection": 1.56,
+   "ev_pct": 18.45,
    "stars": 4,
-   "difference": 0.7,
-   "game": "UTA@MEM"
+   "difference": -0.9,
+   "game": "SAC@LAC"
   },
   {
    "status": "CORROBORATED",
-   "player": "John Collins",
+   "player": "DeMar DeRozan",
    "side": "over",
-   "line": 11.5,
-   "market": "Points Scored",
-   "projection": 13.35,
-   "ev_pct": 18.95,
+   "line": 2.5,
+   "market": "Total Assists",
+   "projection": 3.02,
+   "ev_pct": 15.13,
    "stars": 4,
-   "difference": 1.8,
-   "game": "BOS@DET"
+   "difference": 0.5,
+   "game": "DEN@OKC"
   }
  ],
  "pra_watch": [
   {
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "pra_line": 38.0,
-   "minutes": "moved",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "pra_line": 50.0,
+   "minutes": "locked",
    "components": {
     "pts": {
-     "line": 15.5,
-     "side": "under",
-     "projection": 21.4,
-     "ev_pct": 23.8,
+     "line": 25.5,
+     "side": null,
+     "projection": null,
+     "ev_pct": null,
      "src": "books",
-     "n_books": 5,
-     "prob_over": 0.4737
+     "n_books": 8,
+     "prob_over": 0.4925
     },
     "reb": {
-     "line": 3.5,
+     "line": 10.5,
      "side": null,
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 5,
-     "prob_over": 0.4411
+     "n_books": 8,
+     "prob_over": 0.4599
     },
     "ast": {
-     "line": 6.5,
+     "line": 8.5,
      "side": null,
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 5,
-     "prob_over": 0.4901
+     "n_books": 8,
+     "prob_over": 0.5086
     }
    },
    "covered": 3,
    "covers_pra": null,
-   "market_pra": 40.5,
+   "market_pra": 45.5,
    "market_src": "books",
-   "book_prob_over": 0.4927,
-   "book_n": 7,
+   "book_prob_over": 0.4904,
+   "book_n": 5,
    "book_spread": 4.0,
-   "delta": 2.5,
+   "delta": -4.5,
+   "note": null
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "pra_line": 42.5,
+   "minutes": "locked",
+   "components": {
+    "pts": {
+     "line": 31.5,
+     "side": "under",
+     "projection": 26.81,
+     "ev_pct": 21.12,
+     "src": "books",
+     "n_books": 8,
+     "prob_over": 0.484
+    },
+    "reb": {
+     "line": 3.5,
+     "side": "over",
+     "projection": 3.83,
+     "ev_pct": -6.14,
+     "src": "books",
+     "n_books": 8,
+     "prob_over": 0.5301
+    },
+    "ast": {
+     "line": 5.5,
+     "side": null,
+     "projection": null,
+     "ev_pct": null,
+     "src": "books",
+     "n_books": 8,
+     "prob_over": 0.5358
+    }
+   },
+   "covered": 3,
+   "covers_pra": null,
+   "market_pra": 42.5,
+   "market_src": "books",
+   "book_prob_over": 0.4913,
+   "book_n": 6,
+   "book_spread": 4.0,
+   "delta": 0.0,
    "note": null
   },
   {
@@ -281,13 +289,13 @@
    "minutes": "locked",
    "components": {
     "pts": {
-     "line": 27.5,
+     "line": 25.5,
      "side": null,
      "projection": null,
      "ev_pct": null,
      "src": "books",
      "n_books": 8,
-     "prob_over": 0.4876
+     "prob_over": 0.4959
     },
     "reb": {
      "line": 2.5,
@@ -296,7 +304,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 7,
-     "prob_over": 0.5118
+     "prob_over": 0.4779
     },
     "ast": {
      "line": 6.5,
@@ -305,7 +313,7 @@
      "ev_pct": null,
      "src": "books",
      "n_books": 8,
-     "prob_over": 0.493
+     "prob_over": 0.4512
     }
    },
    "covered": 3,
@@ -319,223 +327,47 @@
    "note": null
   },
   {
-   "player": "Kevin Durant",
-   "team": "HOU",
-   "pra_line": 36.5,
-   "minutes": "moved",
-   "components": {
-    "pts": {
-     "line": 21.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.4717
-    },
-    "reb": {
-     "line": 4.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.4519
-    },
-    "ast": {
-     "line": 3.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.5357
-    }
-   },
-   "covered": 3,
-   "covers_pra": null,
-   "market_pra": 29.5,
-   "market_src": "books",
-   "book_prob_over": 0.4932,
-   "book_n": 5,
-   "book_spread": 4.0,
-   "delta": -7.0,
-   "note": null
-  },
-  {
-   "player": "Alperen Sengun",
-   "team": "HOU",
-   "pra_line": 35.0,
-   "minutes": "moved",
-   "components": {
-    "pts": {
-     "line": 21.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.4757
-    },
-    "reb": {
-     "line": 9.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.4656
-    },
-    "ast": {
-     "line": 7.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.4504
-    }
-   },
-   "covered": 3,
-   "covers_pra": null,
-   "market_pra": 36.5,
-   "market_src": "books",
-   "book_prob_over": 0.4876,
-   "book_n": 5,
-   "book_spread": 4.0,
-   "delta": 1.5,
-   "note": null
-  },
-  {
-   "player": "Lauri Markkanen",
-   "team": "UTA",
-   "pra_line": 32.0,
-   "minutes": "moved",
-   "components": {
-    "pts": {
-     "line": 19.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.492
-    },
-    "reb": {
-     "line": 6.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.5045
-    },
-    "ast": {
-     "line": 1.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 6,
-     "prob_over": 0.545
-    }
-   },
-   "covered": 3,
-   "covers_pra": null,
-   "market_pra": 31.5,
-   "market_src": "books",
-   "book_prob_over": 0.49,
-   "book_n": 6,
-   "book_spread": 4.0,
-   "delta": -0.5,
-   "note": null
-  },
-  {
-   "player": "RJ Barrett",
-   "team": "TOR",
-   "pra_line": 30.0,
-   "minutes": "moved",
-   "components": {
-    "pts": {
-     "line": 22.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.4919
-    },
-    "reb": {
-     "line": 5.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.5219
-    },
-    "ast": {
-     "line": 4.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
-     "src": "books",
-     "n_books": 8,
-     "prob_over": 0.5149
-    }
-   },
-   "covered": 3,
-   "covers_pra": null,
-   "market_pra": 34.0,
-   "market_src": "books",
-   "book_prob_over": 0.5001,
-   "book_n": 6,
-   "book_spread": 4.0,
-   "delta": 4.0,
-   "note": null
-  },
-  {
-   "player": "Amen Thompson",
-   "team": "HOU",
-   "pra_line": 26.0,
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "pra_line": 35.5,
    "minutes": "locked",
    "components": {
     "pts": {
-     "line": 15.5,
+     "line": 12.5,
      "side": null,
      "projection": null,
      "ev_pct": null,
      "src": "books",
      "n_books": 8,
-     "prob_over": 0.4947
+     "prob_over": 0.4746
     },
     "reb": {
-     "line": 6.5,
+     "line": 2.5,
      "side": null,
      "projection": null,
      "ev_pct": null,
      "src": "books",
-     "n_books": 8,
-     "prob_over": 0.5402
+     "n_books": 7,
+     "prob_over": 0.4858
     },
     "ast": {
-     "line": 4.5,
-     "side": null,
-     "projection": null,
-     "ev_pct": null,
+     "line": 7.5,
+     "side": "over",
+     "projection": 5.25,
+     "ev_pct": 4.57,
      "src": "books",
      "n_books": 8,
-     "prob_over": 0.4577
+     "prob_over": 0.5085
     }
    },
    "covered": 3,
    "covers_pra": null,
-   "market_pra": 26.5,
+   "market_pra": 24.5,
    "market_src": "books",
-   "book_prob_over": 0.4894,
-   "book_n": 5,
+   "book_prob_over": 0.4768,
+   "book_n": 6,
    "book_spread": 4.0,
-   "delta": 0.5,
+   "delta": -11.0,
    "note": null
   }
  ],
